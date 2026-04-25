@@ -1,0 +1,16 @@
+{
+  "id": "watercolor-portrait-en",
+  "title": "Soft Watercolor Portrait",
+  "description": "Dreamy watercolor-style portrait with pastel tones, perfect for profile pictures or art prints.",
+  "content": "Watercolor portrait of {argument name=\"subject\" default=\"a young woman\"}, soft pastel tones, {argument name=\"background\" default=\"blurred spring garden\"}, delicate brushstrokes, translucent layers, artistic.",
+  "language": "en",
+  "featured": true,
+  "author": { "name": "Promptfolio Team" },
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["profile-avatar"],
+    "styles": ["watercolor", "illustration"],
+    "subjects": ["portrait-selfie"]
+  },
+  "createdAt": "2026-04-10T10:00:00Z"
+}

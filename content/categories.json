@@ -1,0 +1,248 @@
+[
+  {
+    "id": "profile-avatar",
+    "axis": "useCase",
+    "label": { "ko": "프로필/아바타", "en": "Profile/Avatar" },
+    "slug": "profile-avatar"
+  },
+  {
+    "id": "social-media-post",
+    "axis": "useCase",
+    "label": { "ko": "소셜 미디어 포스트", "en": "Social Media Post" },
+    "slug": "social-media-post"
+  },
+  {
+    "id": "infographic-edu-visual",
+    "axis": "useCase",
+    "label": { "ko": "인포그래픽/교육 비주얼", "en": "Infographic/Edu Visual" },
+    "slug": "infographic-edu-visual"
+  },
+  {
+    "id": "youtube-thumbnail",
+    "axis": "useCase",
+    "label": { "ko": "유튜브 썸네일", "en": "YouTube Thumbnail" },
+    "slug": "youtube-thumbnail"
+  },
+  {
+    "id": "comic-storyboard",
+    "axis": "useCase",
+    "label": { "ko": "만화/스토리보드", "en": "Comic/Storyboard" },
+    "slug": "comic-storyboard"
+  },
+  {
+    "id": "product-marketing",
+    "axis": "useCase",
+    "label": { "ko": "제품 마케팅", "en": "Product Marketing" },
+    "slug": "product-marketing"
+  },
+  {
+    "id": "e-commerce-main-image",
+    "axis": "useCase",
+    "label": { "ko": "이커머스 대표 이미지", "en": "E-commerce Main Image" },
+    "slug": "e-commerce-main-image"
+  },
+  {
+    "id": "game-asset",
+    "axis": "useCase",
+    "label": { "ko": "게임 에셋", "en": "Game Asset" },
+    "slug": "game-asset"
+  },
+  {
+    "id": "poster-flyer",
+    "axis": "useCase",
+    "label": { "ko": "포스터/플라이어", "en": "Poster/Flyer" },
+    "slug": "poster-flyer"
+  },
+  {
+    "id": "app-web-design",
+    "axis": "useCase",
+    "label": { "ko": "앱/웹 디자인", "en": "App/Web Design" },
+    "slug": "app-web-design"
+  },
+  {
+    "id": "photography",
+    "axis": "style",
+    "label": { "ko": "사진", "en": "Photography" },
+    "slug": "photography"
+  },
+  {
+    "id": "cinematic-film-still",
+    "axis": "style",
+    "label": { "ko": "시네마틱/필름 스틸", "en": "Cinematic/Film Still" },
+    "slug": "cinematic-film-still"
+  },
+  {
+    "id": "anime-manga",
+    "axis": "style",
+    "label": { "ko": "애니메이션/만화", "en": "Anime/Manga" },
+    "slug": "anime-manga"
+  },
+  {
+    "id": "illustration",
+    "axis": "style",
+    "label": { "ko": "일러스트레이션", "en": "Illustration" },
+    "slug": "illustration"
+  },
+  {
+    "id": "sketch-line-art",
+    "axis": "style",
+    "label": { "ko": "스케치/선화", "en": "Sketch/Line Art" },
+    "slug": "sketch-line-art"
+  },
+  {
+    "id": "comic-graphic-novel",
+    "axis": "style",
+    "label": { "ko": "코믹/그래픽 노블", "en": "Comic/Graphic Novel" },
+    "slug": "comic-graphic-novel"
+  },
+  {
+    "id": "3d-render",
+    "axis": "style",
+    "label": { "ko": "3D 렌더", "en": "3D Render" },
+    "slug": "3d-render"
+  },
+  {
+    "id": "chibi-q-style",
+    "axis": "style",
+    "label": { "ko": "치비/Q스타일", "en": "Chibi/Q-Style" },
+    "slug": "chibi-q-style"
+  },
+  {
+    "id": "isometric",
+    "axis": "style",
+    "label": { "ko": "아이소메트릭", "en": "Isometric" },
+    "slug": "isometric"
+  },
+  {
+    "id": "pixel-art",
+    "axis": "style",
+    "label": { "ko": "픽셀 아트", "en": "Pixel Art" },
+    "slug": "pixel-art"
+  },
+  {
+    "id": "oil-painting",
+    "axis": "style",
+    "label": { "ko": "유화", "en": "Oil Painting" },
+    "slug": "oil-painting"
+  },
+  {
+    "id": "watercolor",
+    "axis": "style",
+    "label": { "ko": "수채화", "en": "Watercolor" },
+    "slug": "watercolor"
+  },
+  {
+    "id": "ink-chinese-style",
+    "axis": "style",
+    "label": { "ko": "수묵/동양화", "en": "Ink/Chinese Style" },
+    "slug": "ink-chinese-style"
+  },
+  {
+    "id": "retro-vintage",
+    "axis": "style",
+    "label": { "ko": "레트로/빈티지", "en": "Retro/Vintage" },
+    "slug": "retro-vintage"
+  },
+  {
+    "id": "cyberpunk-sci-fi",
+    "axis": "style",
+    "label": { "ko": "사이버펑크/SF", "en": "Cyberpunk/Sci-Fi" },
+    "slug": "cyberpunk-sci-fi"
+  },
+  {
+    "id": "minimalism",
+    "axis": "style",
+    "label": { "ko": "미니멀리즘", "en": "Minimalism" },
+    "slug": "minimalism"
+  },
+  {
+    "id": "portrait-selfie",
+    "axis": "subject",
+    "label": { "ko": "인물/셀피", "en": "Portrait/Selfie" },
+    "slug": "portrait-selfie"
+  },
+  {
+    "id": "influencer-model",
+    "axis": "subject",
+    "label": { "ko": "인플루언서/모델", "en": "Influencer/Model" },
+    "slug": "influencer-model"
+  },
+  {
+    "id": "character",
+    "axis": "subject",
+    "label": { "ko": "캐릭터", "en": "Character" },
+    "slug": "character"
+  },
+  {
+    "id": "group-couple",
+    "axis": "subject",
+    "label": { "ko": "그룹/커플", "en": "Group/Couple" },
+    "slug": "group-couple"
+  },
+  {
+    "id": "product",
+    "axis": "subject",
+    "label": { "ko": "제품", "en": "Product" },
+    "slug": "product"
+  },
+  {
+    "id": "food-drink",
+    "axis": "subject",
+    "label": { "ko": "음식/음료", "en": "Food/Drink" },
+    "slug": "food-drink"
+  },
+  {
+    "id": "fashion-item",
+    "axis": "subject",
+    "label": { "ko": "패션 아이템", "en": "Fashion Item" },
+    "slug": "fashion-item"
+  },
+  {
+    "id": "animal-creature",
+    "axis": "subject",
+    "label": { "ko": "동물/생명체", "en": "Animal/Creature" },
+    "slug": "animal-creature"
+  },
+  {
+    "id": "vehicle",
+    "axis": "subject",
+    "label": { "ko": "차량", "en": "Vehicle" },
+    "slug": "vehicle"
+  },
+  {
+    "id": "architecture-interior",
+    "axis": "subject",
+    "label": { "ko": "건축/인테리어", "en": "Architecture/Interior" },
+    "slug": "architecture-interior"
+  },
+  {
+    "id": "landscape-nature",
+    "axis": "subject",
+    "label": { "ko": "풍경/자연", "en": "Landscape/Nature" },
+    "slug": "landscape-nature"
+  },
+  {
+    "id": "cityscape-street",
+    "axis": "subject",
+    "label": { "ko": "도시/거리", "en": "Cityscape/Street" },
+    "slug": "cityscape-street"
+  },
+  {
+    "id": "diagram-chart",
+    "axis": "subject",
+    "label": { "ko": "다이어그램/차트", "en": "Diagram/Chart" },
+    "slug": "diagram-chart"
+  },
+  {
+    "id": "text-typography",
+    "axis": "subject",
+    "label": { "ko": "텍스트/타이포그래피", "en": "Text/Typography" },
+    "slug": "text-typography"
+  },
+  {
+    "id": "abstract-background",
+    "axis": "subject",
+    "label": { "ko": "추상/배경", "en": "Abstract/Background" },
+    "slug": "abstract-background"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "cinematic-portrait-ko",
+  "title": "시네마틱 인물 포트레이트",
+  "description": "영화 스틸 감성의 인물 포트레이트. 창가의 자연광과 35mm 필름 질감.",
+  "content": "A cinematic portrait of {argument name=\"subject\" default=\"a thoughtful woman\"} near a window, {argument name=\"lighting\" default=\"soft natural morning light\"}, 35mm film grain, shallow depth of field, muted color palette.",
+  "language": "ko",
+  "featured": true,
+  "author": { "name": "Promptfolio Team" },
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["profile-avatar"],
+    "styles": ["photography", "cinematic-film-still"],
+    "subjects": ["portrait-selfie"]
+  },
+  "createdAt": "2026-04-12T09:00:00Z"
+}

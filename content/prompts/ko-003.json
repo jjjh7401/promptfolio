@@ -1,0 +1,16 @@
+{
+  "id": "product-marketing-ko",
+  "title": "제품 마케팅 비주얼",
+  "description": "고급스러운 배경 위에 제품을 돋보이게 하는 상업 광고 스타일 이미지.",
+  "content": "Commercial product photo of {argument name=\"product\" default=\"a perfume bottle\"} on {argument name=\"surface\" default=\"white marble surface\"}, {argument name=\"mood\" default=\"soft studio lighting\"}, clean shadows, high-end advertisement style.",
+  "language": "ko",
+  "featured": false,
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["product-marketing", "e-commerce-main-image"],
+    "styles": ["photography", "minimalism"],
+    "subjects": ["product"]
+  },
+  "createdAt": "2026-04-15T10:30:00Z",
+  "needReferenceImages": true
+}

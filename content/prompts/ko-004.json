@@ -1,0 +1,16 @@
+{
+  "id": "youtube-thumbnail-ko",
+  "title": "유튜브 썸네일 임팩트 디자인",
+  "description": "클릭률을 높이는 강렬한 색감과 레이아웃의 유튜브 썸네일.",
+  "content": "YouTube thumbnail design, bold title text '{argument name=\"title\" default=\"TOP 10 SECRETS\"}', {argument name=\"style\" default=\"dramatic lighting\"}, high contrast colors, eye-catching composition, 16:9 aspect ratio.",
+  "language": "ko",
+  "featured": false,
+  "author": { "name": "Promptfolio Team" },
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["youtube-thumbnail"],
+    "styles": ["illustration", "retro-vintage"],
+    "subjects": ["text-typography"]
+  },
+  "createdAt": "2026-04-17T08:00:00Z"
+}

@@ -1,0 +1,1114 @@
+{
+  "$metadata": {
+    "project": "Promptfolio",
+    "spec": "SPEC-PROMPTFOLIO-001",
+    "version": "1.0.0",
+    "generated": "2026-04-24",
+    "stack": "Next.js 16 App Router + Tailwind v4 + shadcn/ui + TypeScript strict",
+    "total_components": 35
+  },
+  "primitives": [
+    {
+      "name": "Button",
+      "category": "primitive",
+      "shadcn_base": "Button",
+      "intent": "사용자 액션을 트리거하는 기본 버튼 — CTA·복사·별표 저장 등 전반에 사용",
+      "anatomy": ["icon?", "label", "loadingSpinner?"],
+      "states": ["default", "hover", "focus", "active", "disabled", "loading"],
+      "variants": {
+        "variant": ["default", "outline", "ghost", "destructive", "link"],
+        "size": ["sm", "md", "lg", "icon"]
+      },
+      "tokens_used": [
+        "color.primary",
+        "color.text.inverse",
+        "radius.md",
+        "spacing.3",
+        "spacing.4",
+        "font.size.sm",
+        "font.weight.medium",
+        "motion.duration.fast",
+        "motion.ease.standard"
+      ],
+      "a11y": {
+        "role": "button",
+        "keyboard": "Enter·Space로 활성화. disabled 시 aria-disabled=true",
+        "aria": "icon-only 버튼은 aria-label 필수"
+      },
+      "slots": {},
+      "props": {
+        "variant": "\"default\" | \"outline\" | \"ghost\" | \"destructive\" | \"link\"",
+        "size": "\"sm\" | \"md\" | \"lg\" | \"icon\"",
+        "asChild": "boolean",
+        "loading": "boolean",
+        "disabled": "boolean"
+      }
+    },
+    {
+      "name": "Input",
+      "category": "primitive",
+      "shadcn_base": "Input",
+      "intent": "텍스트 입력 필드 — 검색바·변수 입력 폼에 사용",
+      "anatomy": ["label?", "inputField", "helperText?", "errorMessage?"],
+      "states": ["default", "focus", "error", "disabled", "readonly"],
+      "variants": {
+        "size": ["sm", "md"]
+      },
+      "tokens_used": [
+        "color.surface.card",
+        "color.border.default",
+        "color.border.focus",
+        "color.text.primary",
+        "color.text.muted",
+        "radius.md",
+        "spacing.3",
+        "spacing.4",
+        "font.size.sm",
+        "font.size.base"
+      ],
+      "a11y": {
+        "role": "textbox",
+        "keyboard": "Tab으로 포커스. 포커스 링 color.secondary.",
+        "aria": "aria-label 또는 연결된 label 필수. 에러 시 aria-describedby로 에러 메시지 연결"
+      },
+      "slots": {},
+      "props": {
+        "placeholder": "string",
+        "value": "string",
+        "onChange": "(value: string) => void",
+        "error": "string | undefined",
+        "disabled": "boolean"
+      }
+    },
+    {
+      "name": "Textarea",
+      "category": "primitive",
+      "shadcn_base": "Textarea",
+      "intent": "긴 텍스트 입력 — 변수 기본값·개인 메모 입력에 사용",
+      "anatomy": ["label?", "textareaField", "charCount?", "helperText?"],
+      "states": ["default", "focus", "error", "disabled"],
+      "variants": {
+        "resize": ["none", "vertical"]
+      },
+      "tokens_used": [
+        "color.surface.card",
+        "color.border.default",
+        "color.border.focus",
+        "font.family.sans",
+        "radius.md",
+        "spacing.3"
+      ],
+      "a11y": {
+        "role": "textbox",
+        "keyboard": "Tab 포커스. Shift+Tab 역방향.",
+        "aria": "aria-label 또는 label 연결 필수"
+      },
+      "slots": {},
+      "props": {
+        "maxLength": "number",
+        "rows": "number",
+        "value": "string",
+        "onChange": "(value: string) => void"
+      }
+    },
+    {
+      "name": "Card",
+      "category": "primitive",
+      "shadcn_base": "Card",
+      "intent": "콘텐츠 컨테이너 — 프롬프트 카드·설정 패널 등에 사용",
+      "anatomy": ["CardHeader?", "CardContent", "CardFooter?"],
+      "states": ["default", "hover", "focus-within"],
+      "variants": {
+        "padding": ["compact", "default", "loose"]
+      },
+      "tokens_used": [
+        "color.surface.card",
+        "color.border.default",
+        "radius.lg",
+        "shadow.none",
+        "shadow.sm"
+      ],
+      "a11y": {
+        "role": "article (PromptCard로 확장 시)",
+        "keyboard": "카드 자체는 focusable하지 않음. 내부 인터랙티브 요소만 Tab 순회."
+      },
+      "slots": {
+        "header": "CardHeader",
+        "content": "CardContent",
+        "footer": "CardFooter"
+      },
+      "props": {
+        "className": "string"
+      }
+    },
+    {
+      "name": "Badge",
+      "category": "primitive",
+      "shadcn_base": "Badge",
+      "intent": "상태·분류 레이블 표시 — Language·Featured·Raycast Friendly 뱃지에 사용",
+      "anatomy": ["icon?", "label"],
+      "states": ["default"],
+      "variants": {
+        "variant": ["featured", "language", "raycast", "outline", "secondary"],
+        "size": ["sm", "md"]
+      },
+      "tokens_used": [
+        "color.badge.featured",
+        "color.badge.featured-text",
+        "color.badge.language",
+        "color.badge.language-text",
+        "color.badge.raycast",
+        "color.badge.raycast-text",
+        "radius.sm",
+        "spacing.1",
+        "spacing.2",
+        "font.size.xs",
+        "font.weight.medium"
+      ],
+      "a11y": {
+        "role": "status (동적 변경 시) 또는 없음 (정적 레이블)",
+        "keyboard": "포커스 없음 — 부모 카드의 aria로 설명",
+        "aria": "Featured 뱃지: aria-label=\"추천 프롬프트\""
+      },
+      "slots": {},
+      "props": {
+        "variant": "\"featured\" | \"language\" | \"raycast\" | \"outline\" | \"secondary\"",
+        "icon": "React.ReactNode"
+      }
+    },
+    {
+      "name": "Dialog",
+      "category": "primitive",
+      "shadcn_base": "Dialog",
+      "intent": "모달 오버레이 대화창 — 공유 링크 생성 등 집중 액션에 사용",
+      "anatomy": ["DialogTrigger", "DialogOverlay", "DialogContent", "DialogHeader", "DialogFooter", "DialogClose"],
+      "states": ["closed", "open"],
+      "variants": {
+        "size": ["sm", "md", "lg"]
+      },
+      "tokens_used": [
+        "color.surface.elevated",
+        "color.surface.overlay",
+        "radius.xl",
+        "shadow.lg",
+        "z.modal",
+        "motion.duration.base",
+        "motion.ease.emphasis"
+      ],
+      "a11y": {
+        "role": "dialog",
+        "keyboard": "Esc로 닫기. 열릴 때 DialogContent로 포커스 이동. 닫힐 때 트리거로 복귀. Focus trap 필수.",
+        "aria": "aria-labelledby=DialogTitle, aria-describedby=DialogDescription"
+      },
+      "slots": {
+        "trigger": "DialogTrigger",
+        "content": "DialogContent",
+        "header": "DialogHeader",
+        "footer": "DialogFooter"
+      },
+      "props": {
+        "open": "boolean",
+        "onOpenChange": "(open: boolean) => void"
+      }
+    },
+    {
+      "name": "Sheet",
+      "category": "primitive",
+      "shadcn_base": "Sheet",
+      "intent": "사이드 슬라이드 패널 — 프롬프트 상세 뷰·모바일 필터 패널에 사용",
+      "anatomy": ["SheetTrigger", "SheetOverlay", "SheetContent", "SheetHeader", "SheetClose"],
+      "states": ["closed", "open"],
+      "variants": {
+        "side": ["right", "left", "bottom"]
+      },
+      "tokens_used": [
+        "color.surface.elevated",
+        "color.surface.overlay",
+        "z.modal",
+        "motion.duration.slow",
+        "motion.ease.emphasis"
+      ],
+      "a11y": {
+        "role": "dialog",
+        "keyboard": "Esc 닫기. 열릴 때 SheetContent 포커스. Focus trap.",
+        "aria": "aria-labelledby=SheetTitle"
+      },
+      "slots": {
+        "trigger": "SheetTrigger",
+        "content": "SheetContent"
+      },
+      "props": {
+        "side": "\"right\" | \"left\" | \"bottom\"",
+        "open": "boolean",
+        "onOpenChange": "(open: boolean) => void"
+      }
+    },
+    {
+      "name": "Tabs",
+      "category": "primitive",
+      "shadcn_base": "Tabs",
+      "intent": "탭 전환 UI — 카테고리 3축(Use Case·Style·Subject) 필터 전환에 사용",
+      "anatomy": ["TabsList", "TabsTrigger[]", "TabsContent"],
+      "states": ["inactive", "active", "focus"],
+      "variants": {
+        "variant": ["default", "underline"]
+      },
+      "tokens_used": [
+        "color.primary",
+        "color.text.secondary",
+        "color.border.default",
+        "font.size.sm",
+        "font.weight.medium",
+        "spacing.2",
+        "spacing.4",
+        "motion.duration.fast"
+      ],
+      "a11y": {
+        "role": "tablist / tab / tabpanel",
+        "keyboard": "Arrow Left/Right로 탭 이동. Enter/Space로 탭 활성화.",
+        "aria": "aria-selected, aria-controls 자동 연결 (shadcn 기본)"
+      },
+      "slots": {
+        "list": "TabsList",
+        "triggers": "TabsTrigger[]",
+        "panels": "TabsContent[]"
+      },
+      "props": {
+        "defaultValue": "string",
+        "value": "string",
+        "onValueChange": "(value: string) => void"
+      }
+    },
+    {
+      "name": "Command",
+      "category": "primitive",
+      "shadcn_base": "Command",
+      "intent": "키보드 중심 검색·명령 팔레트 — ⌘K 전역 검색의 기반 컴포넌트",
+      "anatomy": ["CommandInput", "CommandList", "CommandEmpty", "CommandGroup", "CommandItem", "CommandSeparator"],
+      "states": ["idle", "searching", "no-results"],
+      "variants": {},
+      "tokens_used": [
+        "color.surface.elevated",
+        "color.border.default",
+        "radius.xl",
+        "shadow.lg",
+        "z.modal",
+        "font.size.sm",
+        "spacing.2",
+        "spacing.4"
+      ],
+      "a11y": {
+        "role": "combobox / listbox",
+        "keyboard": "Arrow Up/Down로 항목 이동. Enter로 선택. Esc로 닫기.",
+        "aria": "aria-expanded, aria-activedescendant, role=option 자동 (shadcn 기본)"
+      },
+      "slots": {
+        "input": "CommandInput",
+        "list": "CommandList",
+        "empty": "CommandEmpty",
+        "groups": "CommandGroup[]"
+      },
+      "props": {
+        "value": "string",
+        "onValueChange": "(value: string) => void",
+        "filter": "(value: string, search: string) => number"
+      }
+    },
+    {
+      "name": "DropdownMenu",
+      "category": "primitive",
+      "shadcn_base": "DropdownMenu",
+      "intent": "컨텍스트 메뉴 — 언어 전환·내 컬렉션 옵션 등에 사용",
+      "anatomy": ["DropdownMenuTrigger", "DropdownMenuContent", "DropdownMenuItem[]", "DropdownMenuSeparator"],
+      "states": ["closed", "open"],
+      "variants": {
+        "align": ["start", "center", "end"]
+      },
+      "tokens_used": [
+        "color.surface.elevated",
+        "color.border.default",
+        "radius.md",
+        "shadow.md",
+        "z.dropdown",
+        "font.size.sm",
+        "spacing.2",
+        "spacing.3"
+      ],
+      "a11y": {
+        "role": "menu / menuitem",
+        "keyboard": "Arrow Up/Down로 항목 이동. Enter로 선택. Esc·Tab으로 닫기.",
+        "aria": "aria-haspopup=menu, aria-expanded"
+      },
+      "slots": {
+        "trigger": "DropdownMenuTrigger",
+        "content": "DropdownMenuContent"
+      },
+      "props": {
+        "open": "boolean",
+        "onOpenChange": "(open: boolean) => void"
+      }
+    },
+    {
+      "name": "Toast",
+      "category": "primitive",
+      "shadcn_base": "Toast",
+      "intent": "짧은 피드백 알림 — '복사 완료'·'공유 링크 복사됨'·에러 메시지에 사용",
+      "anatomy": ["ToastIcon?", "ToastTitle", "ToastDescription?", "ToastClose"],
+      "states": ["entering", "visible", "leaving"],
+      "variants": {
+        "variant": ["default", "success", "error", "warning"],
+        "duration": [1500, 3000, 5000]
+      },
+      "tokens_used": [
+        "color.surface.elevated",
+        "color.border.default",
+        "color.state.success",
+        "color.state.error",
+        "color.accent",
+        "radius.lg",
+        "shadow.lg",
+        "z.toast",
+        "motion.duration.base"
+      ],
+      "a11y": {
+        "role": "status (info·success) / alert (error)",
+        "keyboard": "Esc로 닫기. 자동 소멸 1.5초(복사).",
+        "aria": "aria-live=polite (info) / aria-live=assertive (error)"
+      },
+      "slots": {},
+      "props": {
+        "variant": "\"default\" | \"success\" | \"error\" | \"warning\"",
+        "duration": "number",
+        "title": "string",
+        "description": "string"
+      }
+    },
+    {
+      "name": "Tooltip",
+      "category": "primitive",
+      "shadcn_base": "Tooltip",
+      "intent": "호버 시 보조 설명 — 아이콘 버튼·뱃지 설명에 사용",
+      "anatomy": ["TooltipTrigger", "TooltipContent"],
+      "states": ["hidden", "visible"],
+      "variants": {
+        "side": ["top", "bottom", "left", "right"]
+      },
+      "tokens_used": [
+        "color.neutral.900",
+        "color.text.inverse",
+        "radius.sm",
+        "z.tooltip",
+        "font.size.xs",
+        "spacing.2"
+      ],
+      "a11y": {
+        "role": "tooltip",
+        "keyboard": "포커스 시에도 표시. Esc로 닫기.",
+        "aria": "TooltipContent에 role=tooltip, 트리거에 aria-describedby 자동 연결"
+      },
+      "slots": {},
+      "props": {
+        "content": "string",
+        "side": "\"top\" | \"bottom\" | \"left\" | \"right\"",
+        "delayDuration": "number"
+      }
+    },
+    {
+      "name": "Avatar",
+      "category": "primitive",
+      "shadcn_base": "Avatar",
+      "intent": "프롬프트 작성자 프로필 이미지 표시",
+      "anatomy": ["AvatarImage", "AvatarFallback"],
+      "states": ["loading", "loaded", "error"],
+      "variants": {
+        "size": ["sm", "md", "lg"]
+      },
+      "tokens_used": [
+        "color.neutral.200",
+        "color.text.secondary",
+        "radius.full",
+        "font.size.xs",
+        "font.weight.medium"
+      ],
+      "a11y": {
+        "role": "img",
+        "keyboard": "포커스 없음.",
+        "aria": "alt=작성자 이름"
+      },
+      "slots": {},
+      "props": {
+        "src": "string",
+        "alt": "string",
+        "fallback": "string"
+      }
+    },
+    {
+      "name": "Separator",
+      "category": "primitive",
+      "shadcn_base": "Separator",
+      "intent": "콘텐츠 구분선 — 섹션·메뉴 항목 구분에 사용",
+      "anatomy": ["hr"],
+      "states": ["default"],
+      "variants": {
+        "orientation": ["horizontal", "vertical"]
+      },
+      "tokens_used": ["color.border.default"],
+      "a11y": {
+        "role": "separator",
+        "keyword": "포커스 없음.",
+        "aria": "aria-orientation"
+      },
+      "slots": {},
+      "props": {
+        "orientation": "\"horizontal\" | \"vertical\""
+      }
+    },
+    {
+      "name": "ScrollArea",
+      "category": "primitive",
+      "shadcn_base": "ScrollArea",
+      "intent": "커스텀 스크롤바 — Command Palette 결과 목록·컬렉션 폴더 목록에 사용",
+      "anatomy": ["ScrollAreaViewport", "ScrollAreaScrollbar", "ScrollAreaThumb"],
+      "states": ["default", "scrolling"],
+      "variants": {
+        "direction": ["vertical", "horizontal", "both"]
+      },
+      "tokens_used": [
+        "color.neutral.300",
+        "radius.full",
+        "spacing.1"
+      ],
+      "a11y": {
+        "role": "region",
+        "keyboard": "Arrow 키·PgUp/PgDn 스크롤.",
+        "aria": "aria-label로 스크롤 영역 설명"
+      },
+      "slots": {},
+      "props": {
+        "className": "string"
+      }
+    },
+    {
+      "name": "Skeleton",
+      "category": "primitive",
+      "shadcn_base": "Skeleton",
+      "intent": "로딩 플레이스홀더 — 카드·이미지 로딩 중 표시",
+      "anatomy": ["div (animated)"],
+      "states": ["loading"],
+      "variants": {
+        "shape": ["rectangle", "circle", "text"]
+      },
+      "tokens_used": [
+        "color.neutral.200",
+        "color.neutral.100",
+        "radius.lg",
+        "motion.duration.slow"
+      ],
+      "a11y": {
+        "role": "status",
+        "aria": "aria-label=\"불러오는 중...\" aria-live=polite"
+      },
+      "slots": {},
+      "props": {
+        "className": "string"
+      }
+    },
+    {
+      "name": "Switch",
+      "category": "primitive",
+      "shadcn_base": "Switch",
+      "intent": "다크 모드 토글 — ThemeToggle에서 사용",
+      "anatomy": ["SwitchThumb"],
+      "states": ["off", "on", "focus", "disabled"],
+      "variants": {},
+      "tokens_used": [
+        "color.neutral.200",
+        "color.primary",
+        "color.text.inverse",
+        "radius.full",
+        "motion.duration.fast"
+      ],
+      "a11y": {
+        "role": "switch",
+        "keyboard": "Space로 토글.",
+        "aria": "aria-checked=true/false, aria-label=\"다크 모드 전환\""
+      },
+      "slots": {},
+      "props": {
+        "checked": "boolean",
+        "onCheckedChange": "(checked: boolean) => void"
+      }
+    }
+  ],
+  "composites": [
+    {
+      "name": "SearchCommand",
+      "category": "composite",
+      "shadcn_base": "Command",
+      "intent": "⌘K 전역 검색 팔레트 — 제목·설명·본문 풀텍스트 검색 후 프롬프트 바로 이동",
+      "anatomy": ["CommandDialog", "CommandInput", "CommandList", "CommandEmpty", "CommandGroup", "CommandItem", "HighlightedText"],
+      "states": ["closed", "idle", "searching", "no-results"],
+      "variants": {},
+      "tokens_used": [
+        "color.surface.elevated",
+        "color.border.default",
+        "color.text.primary",
+        "color.secondary",
+        "radius.xl",
+        "shadow.lg",
+        "z.modal",
+        "font.size.sm",
+        "spacing.4",
+        "motion.duration.base"
+      ],
+      "a11y": {
+        "role": "dialog / combobox",
+        "keyboard": "⌘K·Ctrl+K로 열기. Esc로 닫기. Arrow Up/Down 항목 이동. Enter 선택. REQ-SEARCH-01.",
+        "aria": "aria-label=\"프롬프트 검색\""
+      },
+      "slots": {
+        "trigger": "키보드 단축키 (전역 이벤트)",
+        "results": "CommandItem (프롬프트 제목·description)"
+      },
+      "props": {
+        "open": "boolean",
+        "onOpenChange": "(open: boolean) => void",
+        "prompts": "Prompt[]",
+        "onSelect": "(promptId: string) => void"
+      }
+    },
+    {
+      "name": "CategoryChipRow",
+      "category": "composite",
+      "shadcn_base": null,
+      "intent": "카테고리 필터 칩 행 — Use Case·Style·Subject 3축 다중 선택 필터",
+      "anatomy": ["ScrollArea", "Chip[]", "ClearButton?"],
+      "states": ["default", "active", "scroll-needed"],
+      "variants": {
+        "axis": ["useCase", "style", "subject"]
+      },
+      "tokens_used": [
+        "color.primary",
+        "color.text.primary",
+        "color.text.secondary",
+        "color.neutral.100",
+        "color.border.default",
+        "color.border.focus",
+        "radius.full",
+        "spacing.2",
+        "spacing.3",
+        "font.size.sm",
+        "font.weight.medium"
+      ],
+      "a11y": {
+        "role": "group",
+        "keyboard": "Tab으로 칩 이동. Space·Enter로 선택/해제. 선택 상태 aria-pressed=true.",
+        "aria": "group aria-label=카테고리 축 이름"
+      },
+      "slots": {
+        "chips": "Chip[] (PromptCategory[]에서 생성)"
+      },
+      "props": {
+        "axis": "\"useCase\" | \"style\" | \"subject\"",
+        "categories": "PromptCategory[]",
+        "selected": "string[]",
+        "onSelectionChange": "(selected: string[]) => void"
+      }
+    },
+    {
+      "name": "LanguageSwitcher",
+      "category": "composite",
+      "shadcn_base": "DropdownMenu",
+      "intent": "ko↔en UI 언어 전환 드롭다운 — 헤더에 고정 배치. REQ-I18N-05.",
+      "anatomy": ["DropdownMenuTrigger (국기+언어코드)", "DropdownMenuContent", "DropdownMenuItem (ko)", "DropdownMenuItem (en)"],
+      "states": ["closed", "open"],
+      "variants": {},
+      "tokens_used": [
+        "color.text.secondary",
+        "color.surface.elevated",
+        "radius.md",
+        "font.size.sm",
+        "spacing.2",
+        "spacing.3"
+      ],
+      "a11y": {
+        "role": "navigation (lang nav)",
+        "keyboard": "Enter로 드롭다운 열기. Arrow Up/Down으로 언어 선택. Enter로 확인.",
+        "aria": "aria-label=\"언어 선택\", 현재 언어 aria-current=true"
+      },
+      "slots": {},
+      "props": {
+        "locale": "\"ko\" | \"en\"",
+        "onLocaleChange": "(locale: string) => void",
+        "currentPath": "string"
+      }
+    },
+    {
+      "name": "ThemeToggle",
+      "category": "composite",
+      "shadcn_base": null,
+      "intent": "라이트·다크 모드 전환 버튼 — 헤더에 배치. next-themes 사용.",
+      "anatomy": ["Button (icon)", "SunIcon | MoonIcon"],
+      "states": ["light", "dark", "system"],
+      "variants": {},
+      "tokens_used": [
+        "color.text.secondary",
+        "color.border.focus",
+        "radius.md",
+        "motion.duration.fast"
+      ],
+      "a11y": {
+        "role": "button",
+        "keyboard": "Enter·Space로 전환.",
+        "aria": "aria-label=\"라이트 모드로 전환\" / \"다크 모드로 전환\" — 현재 상태에 따라 동적 변경"
+      },
+      "slots": {},
+      "props": {
+        "theme": "\"light\" | \"dark\" | \"system\"",
+        "onThemeChange": "(theme: string) => void"
+      }
+    },
+    {
+      "name": "CopyButton",
+      "category": "composite",
+      "shadcn_base": "Button",
+      "intent": "클립보드 복사 버튼 — 복사 성공 시 체크 아이콘으로 1.5초 전환. REQ-EDITOR-04.",
+      "anatomy": ["Button", "CopyIcon | CheckIcon", "Toast (성공 피드백)"],
+      "states": ["idle", "copying", "success", "error"],
+      "variants": {
+        "size": ["sm", "md", "lg"]
+      },
+      "tokens_used": [
+        "color.primary",
+        "color.state.success",
+        "color.text.inverse",
+        "radius.md",
+        "motion.duration.fast",
+        "motion.ease.standard"
+      ],
+      "a11y": {
+        "role": "button",
+        "keyboard": "Enter·Space로 복사.",
+        "aria": "복사 전 aria-label=\"프롬프트 복사\". 성공 후 aria-label=\"복사 완료\" + aria-live=polite로 상태 공지"
+      },
+      "slots": {},
+      "props": {
+        "content": "string",
+        "onCopied": "() => void",
+        "onError": "(error: Error) => void"
+      }
+    },
+    {
+      "name": "BreadcrumbNav",
+      "category": "composite",
+      "shadcn_base": null,
+      "intent": "현재 위치 표시 — 상세 페이지에서 갤러리 > 프롬프트 제목 경로 표시",
+      "anatomy": ["nav", "ol", "BreadcrumbItem[]", "BreadcrumbSeparator"],
+      "states": ["default"],
+      "variants": {},
+      "tokens_used": [
+        "color.text.secondary",
+        "color.text.link",
+        "font.size.sm",
+        "spacing.2"
+      ],
+      "a11y": {
+        "role": "navigation",
+        "keyboard": "Tab으로 링크 이동.",
+        "aria": "aria-label=\"이동 경로\" aria-current=page (현재 페이지)"
+      },
+      "slots": {},
+      "props": {
+        "items": "{ label: string; href?: string }[]"
+      }
+    },
+    {
+      "name": "EmptyState",
+      "category": "composite",
+      "shadcn_base": null,
+      "intent": "빈 상태 안내 UI — 검색 결과 없음·빈 컬렉션·저장소 초기화 후 등 'empty state first' 원칙 구현",
+      "anatomy": ["Icon (lucide)", "Title", "Description", "ActionButton?"],
+      "states": ["default"],
+      "variants": {
+        "context": ["gallery", "collection", "search", "offline", "error"]
+      },
+      "tokens_used": [
+        "color.neutral.300",
+        "color.text.secondary",
+        "font.size.lg",
+        "font.size.sm",
+        "font.weight.semibold",
+        "spacing.8",
+        "spacing.4"
+      ],
+      "a11y": {
+        "role": "status",
+        "aria": "aria-live=polite. 기술 용어 사용 금지 (brand-voice.md 원칙)."
+      },
+      "slots": {
+        "icon": "lucide 아이콘 (ImageOff·Star·Search 등 컨텍스트별)",
+        "action": "Button (선택적)"
+      },
+      "props": {
+        "context": "\"gallery\" | \"collection\" | \"search\" | \"offline\" | \"error\"",
+        "title": "string",
+        "description": "string",
+        "action": "{ label: string; onClick: () => void } | undefined"
+      }
+    }
+  ],
+  "domain": [
+    {
+      "name": "PromptCard",
+      "category": "domain",
+      "shadcn_base": "Card",
+      "intent": "갤러리 Masonry 그리드의 단위 카드 — 이미지·제목·뱃지 3종·작성자를 표시하고 클릭 시 상세로 이동",
+      "anatomy": ["PromptImage", "BadgeTrio", "CardTitle", "CardDescription", "AuthorLine", "StarButton"],
+      "states": ["default", "hover", "focus", "selected", "starred"],
+      "variants": {
+        "size": ["sm", "md"],
+        "layout": ["masonry", "list"]
+      },
+      "tokens_used": [
+        "color.surface.card",
+        "color.border.default",
+        "color.border.focus",
+        "color.text.primary",
+        "color.text.secondary",
+        "radius.lg",
+        "shadow.none",
+        "shadow.sm",
+        "spacing.4",
+        "spacing.2",
+        "font.size.base",
+        "font.size.sm",
+        "font.weight.semibold",
+        "motion.duration.fast"
+      ],
+      "a11y": {
+        "role": "article",
+        "keyboard": "Enter로 상세 진입. Space로 별표 토글.",
+        "aria": "aria-label=프롬프트 제목. 이미지 alt=prompt.description (REQ-A11Y-03)"
+      },
+      "slots": {
+        "header": "PromptImage (next/image, AVIF→WebP→JPEG, sizes 속성 포함)",
+        "body": "BadgeTrio + CardTitle + CardDescription",
+        "footer": "AuthorLine + StarButton"
+      },
+      "props": {
+        "prompt": "Prompt",
+        "isStarred": "boolean",
+        "onOpen": "(id: string) => void",
+        "onToggleStar": "(id: string) => void"
+      }
+    },
+    {
+      "name": "PromptGrid",
+      "category": "domain",
+      "shadcn_base": null,
+      "intent": "Masonry 레이아웃 그리드 — 이미지 비율 유지, prefers-reduced-motion 존중, 지연 로딩 통합",
+      "anatomy": ["MasonryContainer", "PromptCard[]", "InfiniteScrollTrigger", "SkeletonCard[]"],
+      "states": ["loading", "loaded", "empty", "error"],
+      "variants": {
+        "columns": [2, 3, 4],
+        "gap": ["default"]
+      },
+      "tokens_used": [
+        "spacing.8",
+        "breakpoint.sm",
+        "breakpoint.md",
+        "breakpoint.lg",
+        "motion.duration.slow",
+        "motion.ease.emphasis"
+      ],
+      "a11y": {
+        "role": "list (ul)",
+        "keyboard": "각 PromptCard는 Tab 순회 가능.",
+        "aria": "aria-label=\"프롬프트 갤러리\" (REQ-GALLERY-07: prefers-reduced-motion 애니메이션 비활성)"
+      },
+      "slots": {
+        "cards": "PromptCard[]",
+        "loading": "SkeletonCard[]",
+        "empty": "EmptyState"
+      },
+      "props": {
+        "prompts": "Prompt[]",
+        "isLoading": "boolean",
+        "onLoadMore": "() => void",
+        "hasMore": "boolean",
+        "starredIds": "Set<string>",
+        "onToggleStar": "(id: string) => void"
+      }
+    },
+    {
+      "name": "PromptDetailSheet",
+      "category": "domain",
+      "shadcn_base": "Sheet",
+      "intent": "프롬프트 상세 슬라이드 패널 — 변수 편집기·미리보기·복사·별표를 한 화면에 통합",
+      "anatomy": ["SheetHeader (제목+뱃지)", "VariableInputSection", "PromptPreview", "CopyButton", "ShareLinkDialog?", "StarButton"],
+      "states": ["closed", "open", "editing"],
+      "variants": {
+        "mode": ["view", "edit"]
+      },
+      "tokens_used": [
+        "color.surface.elevated",
+        "radius.xl",
+        "shadow.lg",
+        "z.modal",
+        "spacing.6",
+        "spacing.8"
+      ],
+      "a11y": {
+        "role": "dialog",
+        "keyboard": "Esc로 닫기. Tab으로 VariableInput → CopyButton → StarButton 순환.",
+        "aria": "aria-labelledby=프롬프트 제목"
+      },
+      "slots": {
+        "header": "SheetHeader (제목·BadgeTrio)",
+        "variables": "VariableInput[] (REQ-EDITOR-02)",
+        "preview": "PromptPreview",
+        "actions": "CopyButton + StarButton"
+      },
+      "props": {
+        "prompt": "Prompt",
+        "isStarred": "boolean",
+        "onClose": "() => void",
+        "onToggleStar": "(id: string) => void",
+        "initialVariables": "Record<string, string>"
+      }
+    },
+    {
+      "name": "VariableInput",
+      "category": "domain",
+      "shadcn_base": "Input",
+      "intent": "{argument name=X default=Y} 패턴을 파싱해 자동 생성되는 인라인 변수 입력 필드 — REQ-EDITOR-02",
+      "anatomy": ["Label (변수명)", "Input (초기값=default)", "ResetButton?"],
+      "states": ["default", "focus", "modified", "empty-no-default"],
+      "variants": {},
+      "tokens_used": [
+        "color.border.default",
+        "color.border.focus",
+        "color.secondary",
+        "color.text.muted",
+        "font.size.sm",
+        "font.weight.medium",
+        "radius.md",
+        "spacing.2",
+        "spacing.3"
+      ],
+      "a11y": {
+        "role": "textbox",
+        "keyboard": "Tab으로 다음 변수로 이동.",
+        "aria": "aria-label=변수명. 기본값 없을 시 placeholder=변수명 (REQ-EDITOR-06)"
+      },
+      "slots": {},
+      "props": {
+        "variableName": "string",
+        "defaultValue": "string | undefined",
+        "value": "string",
+        "onChange": "(name: string, value: string) => void"
+      }
+    },
+    {
+      "name": "PromptPreview",
+      "category": "domain",
+      "shadcn_base": null,
+      "intent": "변수 치환 결과를 실시간 표시하는 미리보기 영역 — 변수 칩 하이라이트 포함. REQ-EDITOR-03·07.",
+      "anatomy": ["ScrollArea", "PreviewContent (JetBrains Mono)", "InlineChip[] (변수 하이라이트)", "LineNumbers?"],
+      "states": ["default", "updating", "no-variables"],
+      "variants": {
+        "highlight": ["variables", "none"]
+      },
+      "tokens_used": [
+        "color.surface.card",
+        "color.border.default",
+        "color.variable-chip.background",
+        "color.variable-chip.text",
+        "font.family.mono",
+        "font.size.sm",
+        "radius.lg",
+        "spacing.4",
+        "spacing.6",
+        "motion.duration.fast"
+      ],
+      "a11y": {
+        "role": "region",
+        "keyboard": "포커스 없음. 읽기 전용.",
+        "aria": "aria-label=\"완성된 프롬프트 미리보기\" aria-live=polite (실시간 갱신 150ms 이내 REQ-EDITOR-03)"
+      },
+      "slots": {
+        "content": "텍스트 + InlineChip (변수 치환 위치)"
+      },
+      "props": {
+        "rawContent": "string",
+        "variables": "Record<string, string>",
+        "highlightVariables": "boolean"
+      }
+    },
+    {
+      "name": "CollectionFolderList",
+      "category": "domain",
+      "shadcn_base": null,
+      "intent": "내 컬렉션 폴더 목록 — Phase 1: '기본' 폴더 고정. Phase 2: 사용자 정의 폴더. REQ-COLLECT-03.",
+      "anatomy": ["ScrollArea", "FolderItem[]", "AddFolderButton (Phase 2)"],
+      "states": ["default", "selected", "empty"],
+      "variants": {},
+      "tokens_used": [
+        "color.text.primary",
+        "color.text.secondary",
+        "color.neutral.100",
+        "color.border.focus",
+        "font.size.sm",
+        "font.weight.medium",
+        "spacing.2",
+        "spacing.3",
+        "radius.md"
+      ],
+      "a11y": {
+        "role": "navigation",
+        "keyboard": "Arrow Up/Down으로 폴더 이동. Enter로 선택.",
+        "aria": "aria-label=\"컬렉션 폴더 목록\" aria-current=page (선택된 폴더)"
+      },
+      "slots": {
+        "folders": "FolderItem[] (기본 + 사용자 정의)"
+      },
+      "props": {
+        "folders": "string[]",
+        "selectedFolder": "string",
+        "onSelectFolder": "(folder: string) => void"
+      }
+    },
+    {
+      "name": "CollectionItemRow",
+      "category": "domain",
+      "shadcn_base": "Card",
+      "intent": "컬렉션 목록의 단위 행 — 저장된 프롬프트·변수 스냅샷·저장 날짜·제거 액션 표시",
+      "anatomy": ["ThumbnailImage", "PromptTitle", "VariableSnapshot preview", "SavedDate", "OpenButton", "RemoveButton"],
+      "states": ["default", "hover", "focus"],
+      "variants": {},
+      "tokens_used": [
+        "color.surface.card",
+        "color.border.default",
+        "color.text.primary",
+        "color.text.secondary",
+        "font.size.sm",
+        "font.size.xs",
+        "radius.lg",
+        "spacing.3",
+        "spacing.4"
+      ],
+      "a11y": {
+        "role": "listitem",
+        "keyboard": "Enter로 상세 진입. Delete로 컬렉션에서 제거 (확인 필요).",
+        "aria": "aria-label=프롬프트 제목 + 저장 날짜"
+      },
+      "slots": {},
+      "props": {
+        "collection": "UserCollection",
+        "prompt": "Prompt",
+        "onOpen": "(id: string) => void",
+        "onRemove": "(id: string) => void"
+      }
+    },
+    {
+      "name": "CategoryFilterPanel",
+      "category": "domain",
+      "shadcn_base": "Tabs",
+      "intent": "갤러리 필터 패널 — Use Case·Style·Subject 3축 탭 + 각 축별 CategoryChipRow. REQ-SEARCH-03·04.",
+      "anatomy": ["Tabs (3축)", "TabsContent × 3", "CategoryChipRow × 3", "ActiveFilterSummary", "ResetAllButton"],
+      "states": ["no-filter", "filtered", "collapsed (mobile)"],
+      "variants": {
+        "layout": ["horizontal", "sidebar"]
+      },
+      "tokens_used": [
+        "color.primary",
+        "color.secondary",
+        "color.text.secondary",
+        "font.size.sm",
+        "font.weight.medium",
+        "spacing.4",
+        "spacing.6",
+        "radius.md"
+      ],
+      "a11y": {
+        "role": "search (region)",
+        "keyboard": "Tab→축 탭→칩 순서. Arrow로 탭 이동. Space·Enter로 칩 선택.",
+        "aria": "aria-label=\"프롬프트 필터\" aria-live=polite (결과 수 변경 시)"
+      },
+      "slots": {
+        "tabs": "Tabs (Use Case / Style / Subject)",
+        "chipRows": "CategoryChipRow × 3",
+        "summary": "ActiveFilterSummary"
+      },
+      "props": {
+        "categories": "{ useCases: PromptCategory[]; styles: PromptCategory[]; subjects: PromptCategory[] }",
+        "selected": "{ useCases: string[]; styles: string[]; subjects: string[] }",
+        "onSelectionChange": "(selected) => void",
+        "onReset": "() => void"
+      }
+    },
+    {
+      "name": "BadgeTrio",
+      "category": "domain",
+      "shadcn_base": null,
+      "intent": "Language·Featured·Raycast Friendly 3종 뱃지 그룹 — 카드와 상세 페이지에서 공통 사용",
+      "anatomy": ["Badge (language)", "Badge (featured)?", "Badge (raycast)?"],
+      "states": ["default"],
+      "variants": {},
+      "tokens_used": [
+        "color.badge.featured",
+        "color.badge.featured-text",
+        "color.badge.language",
+        "color.badge.language-text",
+        "color.badge.raycast",
+        "color.badge.raycast-text",
+        "spacing.1",
+        "spacing.2"
+      ],
+      "a11y": {
+        "role": "group",
+        "aria": "aria-label=\"프롬프트 속성\""
+      },
+      "slots": {},
+      "props": {
+        "language": "string",
+        "featured": "boolean",
+        "isRaycastFriendly": "boolean"
+      }
+    },
+    {
+      "name": "ShareLinkDialog",
+      "category": "domain",
+      "shadcn_base": "Dialog",
+      "intent": "Phase 2 공유 링크 생성 Dialog — 현재 변수값 스냅샷을 Base64URL 인코딩해 링크 생성. REQ-SHARE-01·02.",
+      "anatomy": ["DialogTrigger (공유 버튼)", "DialogContent", "LinkPreview (readonly input)", "CopyLinkButton", "DialogClose"],
+      "states": ["closed", "open", "link-copied"],
+      "variants": {},
+      "tokens_used": [
+        "color.surface.elevated",
+        "color.border.default",
+        "color.secondary",
+        "radius.xl",
+        "shadow.lg",
+        "z.modal",
+        "spacing.6"
+      ],
+      "a11y": {
+        "role": "dialog",
+        "keyboard": "Esc로 닫기. Tab으로 LinkPreview → CopyLinkButton.",
+        "aria": "aria-label=\"공유 링크 만들기\""
+      },
+      "slots": {
+        "linkPreview": "Input (readonly, 생성된 URL)",
+        "action": "CopyButton"
+      },
+      "props": {
+        "prompt": "Prompt",
+        "variables": "Record<string, string>",
+        "open": "boolean",
+        "onOpenChange": "(open: boolean) => void"
+      },
+      "phase": "2"
+    }
+  ]
+}

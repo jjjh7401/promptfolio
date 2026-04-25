@@ -1,0 +1,16 @@
+{
+  "id": "food-social-en",
+  "title": "Gourmet Food Photography",
+  "description": "Mouthwatering overhead food photography for restaurant menus and food blogs.",
+  "content": "Overhead gourmet food photography of {argument name=\"dish\" default=\"avocado toast with poached egg\"}, {argument name=\"props\" default=\"white ceramic plate, linen napkin\"}, soft natural light, shallow depth of field.",
+  "language": "en",
+  "featured": false,
+  "author": { "name": "Promptfolio Team" },
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["social-media-post", "e-commerce-main-image"],
+    "styles": ["photography", "minimalism"],
+    "subjects": ["food-drink"]
+  },
+  "createdAt": "2026-04-16T11:00:00Z"
+}

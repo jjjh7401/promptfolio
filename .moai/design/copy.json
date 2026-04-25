@@ -1,0 +1,631 @@
+{
+  "$metadata": {
+    "project": "Promptfolio",
+    "spec": "SPEC-PROMPTFOLIO-001",
+    "version": "1.0.0",
+    "generated": "2026-04-24",
+    "brand_source": ".moai/project/brand/brand-voice.md",
+    "tone": "친절하고 명료한 조력자 — 존댓말 기본, 기술 용어 최소화",
+    "avoided_terms_check": "혁신적인·차세대·게임 체인저·원스톱 솔루션·파워풀한·최첨단·프롬프트 엔지니어 — 이 파일에서 사용 금지"
+  },
+  "locales": ["ko", "en"],
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": {
+          "ko": "마음에 드는 프롬프트를 고르고, 몇 글자만 바꾸면 끝.",
+          "en": "Pick a look. Tweak a few words. Copy. Done.",
+          "a_b_variant": {
+            "ko": "원하는 느낌을 고르고, 바로 사용하세요.",
+            "en": "Find it. Edit it. Copy it. That simple."
+          }
+        },
+        "subhead": {
+          "ko": "GPT-Image 2 프롬프트를 모아뒀어요. 복사해서 ChatGPT에 붙여넣기만 하면 돼요.",
+          "en": "A curated collection of GPT-Image 2 prompts. No API key needed — just copy and use anywhere."
+        },
+        "cta_primary": {
+          "ko": "프롬프트 둘러보기",
+          "en": "Browse Prompts"
+        },
+        "cta_secondary": {
+          "ko": "사용 방법 보기",
+          "en": "How it works"
+        },
+        "sample_grid_caption": {
+          "ko": "인기 예제 모음",
+          "en": "Popular examples"
+        }
+      },
+      "how_it_works": {
+        "section_title": {
+          "ko": "이렇게 쓰면 돼요",
+          "en": "How it works"
+        },
+        "steps": [
+          {
+            "step": 1,
+            "icon": "Search",
+            "title": { "ko": "고르세요", "en": "Pick" },
+            "description": {
+              "ko": "갤러리에서 마음에 드는 프롬프트를 골라요.",
+              "en": "Browse the gallery and pick a prompt you like."
+            }
+          },
+          {
+            "step": 2,
+            "icon": "Edit2",
+            "title": { "ko": "바꾸세요", "en": "Tweak" },
+            "description": {
+              "ko": "변수 칸에 내 상황에 맞는 내용을 몇 글자 입력해요.",
+              "en": "Fill in a few fields to make it yours."
+            }
+          },
+          {
+            "step": 3,
+            "icon": "Copy",
+            "title": { "ko": "복사하세요", "en": "Copy" },
+            "description": {
+              "ko": "복사 버튼 한 번으로 완성된 프롬프트가 클립보드에 담겨요.",
+              "en": "One click copies the finished prompt to your clipboard."
+            }
+          },
+          {
+            "step": 4,
+            "icon": "Sparkles",
+            "title": { "ko": "붙여넣으세요", "en": "Paste" },
+            "description": {
+              "ko": "ChatGPT, Midjourney, 어디든 붙여넣고 이미지를 만들어요.",
+              "en": "Paste into ChatGPT or any AI image tool and create."
+            }
+          }
+        ]
+      },
+      "features": [
+        {
+          "id": "feature-gallery",
+          "icon": "LayoutGrid",
+          "title": { "ko": "Masonry 갤러리", "en": "Masonry Gallery" },
+          "description": {
+            "ko": "이미지 비율 그대로 보여주는 갤러리예요. 썸네일, 피드, 릴스용 예제를 한눈에 훑을 수 있어요.",
+            "en": "Browse prompts by image ratio. Great for finding the right look for thumbnails, feeds, or reels."
+          }
+        },
+        {
+          "id": "feature-variable",
+          "icon": "SlidersHorizontal",
+          "title": { "ko": "변수 편집기", "en": "Variable Editor" },
+          "description": {
+            "ko": "프롬프트 안의 빈칸을 직접 채워보세요. 미리보기가 바로 바뀌어요.",
+            "en": "Fill in the blanks and watch the preview update in real time."
+          }
+        },
+        {
+          "id": "feature-collection",
+          "icon": "Star",
+          "title": { "ko": "내 컬렉션", "en": "My Collection" },
+          "description": {
+            "ko": "마음에 드는 프롬프트에 별표를 눌러 저장해 두세요. 회원가입 없이도 내 브라우저에 안전하게 보관돼요.",
+            "en": "Star prompts to save them. No sign-up needed — stored safely in your browser."
+          }
+        },
+        {
+          "id": "feature-search",
+          "icon": "Search",
+          "title": { "ko": "⌘K 빠른 검색", "en": "⌘K Quick Search" },
+          "description": {
+            "ko": "⌘K 단축키로 어디서든 프롬프트를 바로 검색할 수 있어요.",
+            "en": "Press ⌘K anywhere to instantly search all prompts."
+          }
+        }
+      ],
+      "featured_section": {
+        "title": { "ko": "추천 프롬프트", "en": "Featured Prompts" },
+        "view_all": { "ko": "전체 보기", "en": "View all" }
+      },
+      "cta": {
+        "headline": {
+          "ko": "지금 바로 시작해 보세요.",
+          "en": "Start creating right now."
+        },
+        "description": {
+          "ko": "회원가입도, API 키도 필요 없어요. 갤러리에서 고르는 것부터 시작이에요.",
+          "en": "No sign-up, no API key. Just browse, pick, and copy."
+        },
+        "button": {
+          "ko": "갤러리로 가기",
+          "en": "Go to Gallery"
+        }
+      },
+      "footer": {
+        "logo_caption": {
+          "ko": "Promptfolio",
+          "en": "Promptfolio"
+        },
+        "tagline": {
+          "ko": "GPT-Image 2 프롬프트 모음",
+          "en": "A curated GPT-Image 2 prompt collection"
+        },
+        "links": [
+          { "id": "gallery", "label": { "ko": "갤러리", "en": "Gallery" }, "href": "/gallery" },
+          { "id": "collection", "label": { "ko": "내 컬렉션", "en": "My Collection" }, "href": "/collection" },
+          { "id": "about", "label": { "ko": "소개", "en": "About" }, "href": "/about" },
+          { "id": "contribute", "label": { "ko": "기여하기", "en": "Contribute" }, "href": "https://github.com" }
+        ],
+        "legal": {
+          "ko": "콘텐츠 라이선스: CC BY 4.0 · 코드: MIT",
+          "en": "Content: CC BY 4.0 · Code: MIT"
+        },
+        "made_with": {
+          "ko": "오픈소스로 만들었어요",
+          "en": "Built open source"
+        }
+      }
+    },
+    "gallery": {
+      "page_title": {
+        "ko": "갤러리",
+        "en": "Gallery"
+      },
+      "page_description": {
+        "ko": "GPT-Image 2 프롬프트 예제 모음",
+        "en": "GPT-Image 2 prompt examples"
+      },
+      "search_placeholder": {
+        "ko": "프롬프트 제목, 내용으로 검색...",
+        "en": "Search prompts..."
+      },
+      "result_count": {
+        "ko": "{{count}}개의 프롬프트",
+        "en": "{{count}} prompts"
+      },
+      "result_count_filtered": {
+        "ko": "{{count}}개 찾았어요",
+        "en": "{{count}} found"
+      },
+      "filter_label": {
+        "ko": "필터",
+        "en": "Filter"
+      },
+      "filter_reset": {
+        "ko": "필터 초기화",
+        "en": "Clear filters"
+      },
+      "filter_active": {
+        "ko": "{{count}}개 필터 적용 중",
+        "en": "{{count}} filters active"
+      },
+      "filter_axis_use_case": {
+        "ko": "용도",
+        "en": "Use Case"
+      },
+      "filter_axis_style": {
+        "ko": "스타일",
+        "en": "Style"
+      },
+      "filter_axis_subject": {
+        "ko": "주제",
+        "en": "Subject"
+      },
+      "language_filter": {
+        "ko": "언어",
+        "en": "Language"
+      },
+      "language_filter_all": {
+        "ko": "전체",
+        "en": "All"
+      },
+      "language_filter_ko": {
+        "ko": "한국어",
+        "en": "Korean"
+      },
+      "language_filter_en": {
+        "ko": "영어",
+        "en": "English"
+      },
+      "empty_state": {
+        "ko": "조건에 맞는 프롬프트가 아직 없어요.",
+        "en": "No prompts match your filters yet."
+      },
+      "empty_state_description": {
+        "ko": "필터를 초기화하거나 다른 검색어를 입력해 보세요.",
+        "en": "Try clearing your filters or using a different search term."
+      },
+      "empty_state_action": {
+        "ko": "필터 초기화",
+        "en": "Clear filters"
+      },
+      "empty_state_all_prompts": {
+        "ko": "아직 등록된 프롬프트가 없어요. 첫 번째 기여자가 되어볼까요?",
+        "en": "No prompts yet. Want to be the first contributor?"
+      },
+      "empty_state_contribute": {
+        "ko": "프롬프트 추가하기",
+        "en": "Add a prompt"
+      },
+      "load_more": {
+        "ko": "더 보기",
+        "en": "Load more"
+      },
+      "loading": {
+        "ko": "불러오는 중...",
+        "en": "Loading..."
+      },
+      "image_error_alt": {
+        "ko": "이미지를 불러올 수 없어요",
+        "en": "Image unavailable"
+      },
+      "offline_warning": {
+        "ko": "오프라인 모드 — 최근 본 프롬프트만 표시돼요.",
+        "en": "Offline — showing prompts you already viewed."
+      }
+    },
+    "detail": {
+      "page_title_suffix": {
+        "ko": "— 프롬프트 상세",
+        "en": "— Prompt Detail"
+      },
+      "back_to_gallery": {
+        "ko": "갤러리로 돌아가기",
+        "en": "Back to gallery"
+      },
+      "variables_section_title": {
+        "ko": "변수 입력",
+        "en": "Fill in variables"
+      },
+      "variables_section_description": {
+        "ko": "아래 칸을 채우면 프롬프트가 자동으로 완성돼요.",
+        "en": "Fill in the fields below to complete your prompt."
+      },
+      "preview_section_title": {
+        "ko": "완성된 프롬프트",
+        "en": "Your prompt"
+      },
+      "copy_button": {
+        "ko": "복사",
+        "en": "Copy"
+      },
+      "copy_button_icon_label": {
+        "ko": "프롬프트 복사",
+        "en": "Copy prompt"
+      },
+      "copied_toast": {
+        "ko": "복사 완료",
+        "en": "Copied"
+      },
+      "copied_toast_description": {
+        "ko": "ChatGPT나 원하는 도구에 붙여넣으세요.",
+        "en": "Paste into ChatGPT or any tool you like."
+      },
+      "copy_fallback_banner": {
+        "ko": "텍스트를 수동으로 선택해 복사해 주세요.",
+        "en": "Please select the text manually and copy it."
+      },
+      "variable_placeholder": {
+        "ko": "{{variableName}} 입력...",
+        "en": "Enter {{variableName}}..."
+      },
+      "variable_no_default_hint": {
+        "ko": "기본값이 없어요. 비워두면 원문 그대로 복사돼요.",
+        "en": "No default — leave blank to keep the original token."
+      },
+      "star_button_add": {
+        "ko": "내 컬렉션에 저장",
+        "en": "Save to collection"
+      },
+      "star_button_remove": {
+        "ko": "컬렉션에서 제거",
+        "en": "Remove from collection"
+      },
+      "star_button_icon_label": {
+        "ko": "별표 저장",
+        "en": "Star"
+      },
+      "share_button": {
+        "ko": "공유 링크 만들기",
+        "en": "Share"
+      },
+      "author_label": {
+        "ko": "작성자",
+        "en": "Author"
+      },
+      "source_link_label": {
+        "ko": "원본 보기",
+        "en": "View source"
+      },
+      "category_label": {
+        "ko": "카테고리",
+        "en": "Category"
+      },
+      "language_label": {
+        "ko": "언어",
+        "en": "Language"
+      },
+      "raycast_hint": {
+        "ko": "이 프롬프트는 Raycast에서도 사용할 수 있어요.",
+        "en": "This prompt works with Raycast too."
+      },
+      "not_found_title": {
+        "ko": "프롬프트를 찾을 수 없어요.",
+        "en": "Prompt not found."
+      },
+      "not_found_description": {
+        "ko": "삭제됐거나 주소가 잘못됐을 수 있어요.",
+        "en": "It may have been removed or the URL is incorrect."
+      },
+      "not_found_action": {
+        "ko": "갤러리로 돌아가기",
+        "en": "Back to gallery"
+      }
+    },
+    "collection": {
+      "page_title": {
+        "ko": "내 컬렉션",
+        "en": "My Collection"
+      },
+      "page_description": {
+        "ko": "별표로 저장한 프롬프트 목록",
+        "en": "Prompts you've starred"
+      },
+      "folder_default": {
+        "ko": "기본",
+        "en": "Default"
+      },
+      "folder_new": {
+        "ko": "새 폴더",
+        "en": "New folder"
+      },
+      "folder_new_placeholder": {
+        "ko": "폴더 이름을 입력하세요",
+        "en": "Folder name"
+      },
+      "empty_state": {
+        "ko": "아직 담아둔 프롬프트가 없어요.",
+        "en": "No saved prompts yet."
+      },
+      "empty_state_description": {
+        "ko": "마음에 드는 카드에서 별표를 눌러 보세요.",
+        "en": "Star a prompt in the gallery to keep it here."
+      },
+      "empty_state_action": {
+        "ko": "갤러리에서 고르러 가기",
+        "en": "Browse the gallery"
+      },
+      "incognito_warning": {
+        "ko": "시크릿 창에서는 창을 닫으면 저장된 프롬프트가 사라져요.",
+        "en": "In private browsing, saved prompts will be lost when you close the window."
+      },
+      "storage_warning": {
+        "ko": "저장 공간이 거의 찼어요. 오래된 항목을 정리해 보세요.",
+        "en": "Storage is almost full. Consider removing old items."
+      },
+      "item_saved_at": {
+        "ko": "{{date}}에 저장",
+        "en": "Saved {{date}}"
+      },
+      "item_open": {
+        "ko": "열기",
+        "en": "Open"
+      },
+      "item_remove": {
+        "ko": "컬렉션에서 제거",
+        "en": "Remove from collection"
+      },
+      "item_remove_confirm": {
+        "ko": "정말 제거할까요?",
+        "en": "Remove this prompt?"
+      },
+      "item_remove_confirm_action": {
+        "ko": "제거",
+        "en": "Remove"
+      },
+      "item_remove_cancel": {
+        "ko": "취소",
+        "en": "Cancel"
+      },
+      "snapshot_label": {
+        "ko": "저장된 변수값",
+        "en": "Saved variables"
+      }
+    },
+    "share": {
+      "page_title": {
+        "ko": "공유된 프롬프트",
+        "en": "Shared Prompt"
+      },
+      "readonly_notice": {
+        "ko": "읽기 전용 보기예요. 변수를 직접 바꾸려면 내 컬렉션에 담으세요.",
+        "en": "You're viewing a read-only snapshot. Add it to your collection to edit."
+      },
+      "add_to_collection": {
+        "ko": "이 복사본을 내 컬렉션에 담기",
+        "en": "Add to my collection"
+      },
+      "invalid_token_title": {
+        "ko": "공유 링크가 유효하지 않아요.",
+        "en": "This share link isn't valid."
+      },
+      "invalid_token_description": {
+        "ko": "링크가 손상됐거나 만료됐을 수 있어요. 갤러리에서 직접 찾아볼까요?",
+        "en": "The link may be broken or expired. Browse the gallery instead."
+      },
+      "invalid_token_action": {
+        "ko": "갤러리로 가기",
+        "en": "Go to Gallery"
+      },
+      "share_link_copied": {
+        "ko": "공유 링크가 복사되었어요.",
+        "en": "Share link copied."
+      },
+      "phase": "2"
+    },
+    "about": {
+      "page_title": {
+        "ko": "소개",
+        "en": "About"
+      },
+      "description": {
+        "ko": "Promptfolio는 GPT-Image 2 프롬프트를 모아두고, 고르고, 바로 사용할 수 있게 도와주는 오픈소스 웹앱이에요.",
+        "en": "Promptfolio is an open-source app for browsing, customizing, and copying GPT-Image 2 prompts."
+      },
+      "contribute_title": {
+        "ko": "프롬프트 추가하기",
+        "en": "Contribute a prompt"
+      },
+      "contribute_description": {
+        "ko": "GitHub Issue 하나로 프롬프트를 추가할 수 있어요. PR은 필요 없어요.",
+        "en": "Add a prompt by opening a GitHub Issue. No PR needed."
+      },
+      "contribute_action": {
+        "ko": "GitHub에서 추가하기",
+        "en": "Open an issue on GitHub"
+      },
+      "license": {
+        "ko": "콘텐츠 라이선스: CC BY 4.0 · 코드: MIT",
+        "en": "Content: CC BY 4.0 · Code: MIT"
+      }
+    },
+    "nav": {
+      "gallery": {
+        "ko": "갤러리",
+        "en": "Gallery"
+      },
+      "collection": {
+        "ko": "내 컬렉션",
+        "en": "My Collection"
+      },
+      "about": {
+        "ko": "소개",
+        "en": "About"
+      },
+      "search_trigger": {
+        "ko": "검색",
+        "en": "Search"
+      },
+      "search_shortcut_hint": {
+        "ko": "⌘K",
+        "en": "⌘K"
+      },
+      "logo_alt": {
+        "ko": "Promptfolio 홈으로",
+        "en": "Go to Promptfolio home"
+      },
+      "mobile_menu_open": {
+        "ko": "메뉴 열기",
+        "en": "Open menu"
+      },
+      "mobile_menu_close": {
+        "ko": "메뉴 닫기",
+        "en": "Close menu"
+      }
+    }
+  },
+  "a11y_labels": {
+    "gallery_grid": {
+      "ko": "프롬프트 갤러리",
+      "en": "Prompt gallery"
+    },
+    "filter_panel": {
+      "ko": "프롬프트 필터",
+      "en": "Filter prompts"
+    },
+    "search_input": {
+      "ko": "프롬프트 검색",
+      "en": "Search prompts"
+    },
+    "command_palette": {
+      "ko": "빠른 검색 — ⌘K로 열기",
+      "en": "Quick search — press ⌘K to open"
+    },
+    "star_button_starred": {
+      "ko": "컬렉션에서 제거",
+      "en": "Remove from collection"
+    },
+    "star_button_unstarred": {
+      "ko": "내 컬렉션에 저장",
+      "en": "Save to collection"
+    },
+    "theme_toggle_to_dark": {
+      "ko": "다크 모드로 전환",
+      "en": "Switch to dark mode"
+    },
+    "theme_toggle_to_light": {
+      "ko": "라이트 모드로 전환",
+      "en": "Switch to light mode"
+    },
+    "language_selector": {
+      "ko": "언어 선택",
+      "en": "Select language"
+    },
+    "prompt_image": {
+      "ko": "프롬프트 예제 이미지",
+      "en": "Prompt example image"
+    },
+    "copy_button": {
+      "ko": "프롬프트 복사",
+      "en": "Copy prompt"
+    },
+    "copy_button_success": {
+      "ko": "복사 완료",
+      "en": "Copied"
+    },
+    "breadcrumb_nav": {
+      "ko": "이동 경로",
+      "en": "Breadcrumb navigation"
+    },
+    "variable_editor_region": {
+      "ko": "변수 입력 영역",
+      "en": "Variable input area"
+    },
+    "preview_region": {
+      "ko": "완성된 프롬프트 미리보기",
+      "en": "Completed prompt preview"
+    },
+    "collection_folder_list": {
+      "ko": "컬렉션 폴더 목록",
+      "en": "Collection folder list"
+    },
+    "offline_banner": {
+      "ko": "오프라인 알림",
+      "en": "Offline notice"
+    }
+  },
+  "error_states": {
+    "generic_error": {
+      "ko": "잠시 문제가 생겼어요. 새로고침하면 나을 거예요.",
+      "en": "Something went wrong. Try refreshing the page."
+    },
+    "image_load_error": {
+      "ko": "이미지를 불러올 수 없어요.",
+      "en": "This image couldn't be loaded."
+    },
+    "clipboard_error": {
+      "ko": "자동 복사에 실패했어요. 텍스트를 직접 선택해서 복사해 주세요.",
+      "en": "Auto-copy failed. Please select and copy the text manually."
+    },
+    "storage_quota_error": {
+      "ko": "저장 공간이 꽉 찼어요. 오래된 프롬프트를 제거해 보세요.",
+      "en": "Storage is full. Try removing some older prompts."
+    },
+    "prompt_parse_error": {
+      "ko": "이 프롬프트가 조금 이상해요. 다시 불러올게요.",
+      "en": "This prompt looks a bit off. Let us reload it."
+    },
+    "not_found_prompt": {
+      "ko": "해당 프롬프트를 찾을 수 없어요.",
+      "en": "Prompt not found."
+    },
+    "share_link_invalid": {
+      "ko": "공유 링크가 유효하지 않아요. 갤러리에서 직접 찾아볼까요?",
+      "en": "This share link isn't valid. Browse the gallery instead."
+    },
+    "offline_message": {
+      "ko": "오프라인 모드 — 최근 본 프롬프트만 표시돼요.",
+      "en": "Offline — showing prompts you already viewed."
+    },
+    "indexeddb_unavailable": {
+      "ko": "이 브라우저에서는 저장 기능이 제한돼요. localStorage를 대신 사용할게요.",
+      "en": "Storage is limited in this browser. Using fallback storage instead."
+    }
+  }
+}

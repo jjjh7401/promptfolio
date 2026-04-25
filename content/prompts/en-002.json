@@ -1,0 +1,16 @@
+{
+  "id": "social-influencer-en",
+  "title": "Social Media Influencer Shot",
+  "description": "Clean and vibrant lifestyle photo for Instagram and social media posts featuring an influencer look.",
+  "content": "Lifestyle photo of {argument name=\"person\" default=\"a stylish influencer\"}, {argument name=\"location\" default=\"minimalist coffee shop\"}, warm tones, natural light, candid pose, Instagram aesthetic.",
+  "language": "en",
+  "featured": false,
+  "author": { "name": "Promptfolio Team", "link": "https://promptfolio.app" },
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["social-media-post"],
+    "styles": ["photography"],
+    "subjects": ["influencer-model"]
+  },
+  "createdAt": "2026-04-11T12:00:00Z"
+}

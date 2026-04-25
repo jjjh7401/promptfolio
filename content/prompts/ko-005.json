@@ -1,0 +1,15 @@
+{
+  "id": "event-poster-ko",
+  "title": "이벤트 포스터 디자인",
+  "description": "문화 행사나 클럽 이벤트를 위한 사이버펑크 감성의 포스터.",
+  "content": "Cyberpunk event poster for '{argument name=\"event\" default=\"NEON FESTIVAL 2026\"}', neon lights, dark urban background, glitch effects, futuristic typography, {argument name=\"color\" default=\"purple and cyan\"}.",
+  "language": "ko",
+  "featured": false,
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["poster-flyer"],
+    "styles": ["cyberpunk-sci-fi", "illustration"],
+    "subjects": ["cityscape-street"]
+  },
+  "createdAt": "2026-04-18T16:00:00Z"
+}

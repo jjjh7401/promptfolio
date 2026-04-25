@@ -1,0 +1,16 @@
+{
+  "id": "pixel-game-asset-en",
+  "title": "Pixel Art Game Character",
+  "description": "Retro 16-bit pixel art character sprite for game assets and indie game development.",
+  "content": "16-bit pixel art sprite of {argument name=\"character\" default=\"a knight warrior\"}, {argument name=\"pose\" default=\"idle stance\"}, vibrant pixel palette, game asset style, transparent background.",
+  "language": "en",
+  "featured": false,
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["game-asset"],
+    "styles": ["pixel-art"],
+    "subjects": ["character"]
+  },
+  "createdAt": "2026-04-14T09:30:00Z",
+  "needReferenceImages": true
+}

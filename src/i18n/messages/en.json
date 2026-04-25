@@ -1,0 +1,589 @@
+{
+  "common": {
+    "appName": "Promptfolio",
+    "gallery": "Gallery",
+    "search": "Search",
+    "collection": "Collection",
+    "about": "About",
+    "underConstruction": "Under Construction",
+    "backToHome": "Back to Home",
+    "theme": {
+      "light": "Light Mode",
+      "dark": "Dark Mode",
+      "system": "System"
+    }
+  },
+  "nav": {
+    "gallery": "Gallery",
+    "collection": "My Collection",
+    "about": "About",
+    "searchTrigger": "Search",
+    "searchShortcut": "⌘K",
+    "logoAlt": "Go to Promptfolio home",
+    "mobileMenuOpen": "Open menu",
+    "mobileMenuClose": "Close menu",
+    "projects": "Projects",
+    "templates": "Templates",
+    "library": "Library",
+    "portfolio": "Portfolio",
+    "searchPlaceholder": "Search prompts…"
+  },
+  "home": {
+    "title": "Pick a look. Tweak a few words. Copy. Done.",
+    "subtitle": "A curated collection of GPT-Image 2 prompts. No API key needed — just copy and use anywhere.",
+    "cta": "Browse Prompts",
+    "ctaSecondary": "How it works",
+    "sampleGridCaption": "Popular examples",
+    "howItWorks": {
+      "sectionTitle": "How it works",
+      "step1Title": "Pick",
+      "step1Description": "Browse the gallery and pick a prompt you like.",
+      "step2Title": "Tweak",
+      "step2Description": "Fill in a few fields to make it yours.",
+      "step3Title": "Copy",
+      "step3Description": "One click copies the finished prompt to your clipboard.",
+      "step4Title": "Paste",
+      "step4Description": "Paste into ChatGPT or any AI image tool and create."
+    },
+    "features": {
+      "galleryTitle": "Masonry Gallery",
+      "galleryDescription": "Browse prompts by image ratio. Great for finding the right look for thumbnails, feeds, or reels.",
+      "variableTitle": "Variable Editor",
+      "variableDescription": "Fill in the blanks and watch the preview update in real time.",
+      "collectionTitle": "My Collection",
+      "collectionDescription": "Star prompts to save them. No sign-up needed — stored safely in your browser.",
+      "searchTitle": "⌘K Quick Search",
+      "searchDescription": "Press ⌘K anywhere to instantly search all prompts."
+    },
+    "featured": {
+      "sectionTitle": "Featured Prompts",
+      "viewAll": "View all"
+    },
+    "ctaSection": {
+      "headline": "Start creating right now.",
+      "description": "No sign-up, no API key. Just browse, pick, and copy.",
+      "button": "Go to Gallery"
+    },
+    "footer": {
+      "logoCaption": "Promptfolio",
+      "tagline": "A curated GPT-Image 2 prompt collection",
+      "linkGallery": "Gallery",
+      "linkCollection": "My Collection",
+      "linkAbout": "About",
+      "linkContribute": "Contribute",
+      "legal": "Content: CC BY 4.0 · Code: MIT",
+      "madeWith": "Built open source"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "description": "GPT-Image 2 prompt examples",
+    "searchPlaceholder": "Search prompts...",
+    "resultCount": "{{count}} prompts",
+    "resultCountFiltered": "{{count}} found",
+    "filterLabel": "Filter",
+    "filterReset": "Clear filters",
+    "filterActive": "{{count}} filters active",
+    "filterAxisUseCase": "Use Case",
+    "filterAxisStyle": "Style",
+    "filterAxisSubject": "Subject",
+    "languageFilter": "Language",
+    "languageFilterAll": "All",
+    "languageFilterKo": "Korean",
+    "languageFilterEn": "English",
+    "empty": {
+      "title": "No prompts match your filters yet.",
+      "description": "Try clearing your filters or using a different search term.",
+      "reset": "Clear filters",
+      "allPrompts": "No prompts yet. Want to be the first contributor?",
+      "contribute": "Add a prompt"
+    },
+    "loadMore": "Load more",
+    "loading": "Loading...",
+    "imageErrorAlt": "Image unavailable",
+    "offlineWarning": "Offline — showing prompts you already viewed.",
+    "filters": {
+      "useCases": "Use Cases",
+      "styles": "Styles",
+      "subjects": "Subjects",
+      "language": "Language",
+      "languageAll": "All"
+    },
+    "badge": {
+      "featured": "Featured",
+      "language": {
+        "ko": "Language-ko",
+        "en": "Language-en"
+      },
+      "raycast": "Raycast Friendly"
+    }
+  },
+  "search": {
+    "openShortcut": "Search",
+    "placeholder": "Search prompts by title or content...",
+    "empty": "No prompts found",
+    "viewAll": "View all results"
+  },
+  "collection": {
+    "title": "My Collection",
+    "description": "Prompts you've starred",
+    "star": "Save to collection",
+    "unstar": "Remove from collection",
+    "starred": "Added to collection",
+    "unstarred": "Removed from collection",
+    "folderDefault": "Default",
+    "folderNew": "New folder",
+    "folderNewPlaceholder": "Folder name",
+    "empty": {
+      "title": "No saved prompts yet.",
+      "description": "Star a prompt in the gallery to keep it here.",
+      "cta": "Browse the gallery"
+    },
+    "remove": "Remove from collection",
+    "removed": "Removed from collection",
+    "removeConfirm": "Remove this prompt?",
+    "removeConfirmAction": "Remove",
+    "removeCancel": "Cancel",
+    "itemOpen": "Open",
+    "itemSavedAt": "Saved {{date}}",
+    "snapshotLabel": "Saved variables",
+    "lastEditedAt": "Last edited",
+    "incognitoWarning": "In private browsing, saved prompts will be lost when you close the window.",
+    "storageWarning": "Storage is almost full. Consider removing old items.",
+    "privateModeHint": "In private mode, your saved prompts may be lost when the window closes",
+    "errors": {
+      "quotaExceeded": "Storage is full. Please remove some items.",
+      "unavailable": "Your browser does not support storage"
+    }
+  },
+  "detail": {
+    "backToGallery": "← Back to Gallery",
+    "pageTitleSuffix": "— Prompt Detail",
+    "variablesSectionTitle": "Fill in variables",
+    "variablesSectionDescription": "Fill in the fields below to complete your prompt.",
+    "previewSectionTitle": "Your prompt",
+    "starButtonAdd": "Save to collection",
+    "starButtonRemove": "Remove from collection",
+    "authorLabel": "Author",
+    "sourceLinkLabel": "View source",
+    "categoryLabel": "Category",
+    "languageLabel": "Language",
+    "raycastHint": "This prompt works with Raycast too.",
+    "notFoundTitle": "Prompt not found.",
+    "notFoundDescription": "It may have been removed or the URL is incorrect.",
+    "notFoundAction": "Back to gallery",
+    "variables": {
+      "heading": "Edit Variables",
+      "empty": "This prompt has no editable variables"
+    },
+    "preview": {
+      "heading": "Completed Prompt"
+    },
+    "metadata": {
+      "author": "Author",
+      "source": "Source",
+      "createdAt": "Created"
+    }
+  },
+  "editor": {
+    "copy": "Copy",
+    "copySuccess": "Copied!",
+    "copiedToast": "Copied",
+    "copiedToastDescription": "Paste into ChatGPT or any tool you like.",
+    "copyButtonIconLabel": "Copy prompt",
+    "copyFailed": "Copy failed. Please select the text manually.",
+    "copyFallbackBanner": "Please select the text manually and copy it.",
+    "manualCopyHint": "Select the text above manually to copy",
+    "variablePlaceholder": "Enter {{variableName}}...",
+    "variableNoDefaultHint": "No default — leave blank to keep the original token."
+  },
+  "about": {
+    "title": "About Promptfolio",
+    "pageTitle": "About",
+    "description": "Promptfolio is an open-source app for browsing, customizing, and copying GPT-Image 2 prompts.",
+    "contributeTitle": "Contribute a prompt",
+    "contributeDescription": "Add a prompt by opening a GitHub Issue. No PR needed.",
+    "contributeAction": "Open an issue on GitHub",
+    "license": "Content: CC BY 4.0 · Code: MIT",
+    "opensource": "This project is open source",
+    "phase1": "Phase 1 Features",
+    "features": {
+      "gallery": "Prompt gallery and search",
+      "editor": "Prompt detail viewer and editor",
+      "collection": "Personal collection management",
+      "i18n": "Korean / English support"
+    }
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you requested does not exist",
+    "backHome": "Back to Home"
+  },
+  "a11y": {
+    "galleryGrid": "Prompt gallery",
+    "filterPanel": "Filter prompts",
+    "searchInput": "Search prompts",
+    "commandPalette": "Quick search — press ⌘K to open",
+    "starButtonStarred": "Remove from collection",
+    "starButtonUnstarred": "Save to collection",
+    "themeToggleToDark": "Switch to dark mode",
+    "themeToggleToLight": "Switch to light mode",
+    "languageSelector": "Select language",
+    "promptImage": "Prompt example image",
+    "copyButton": "Copy prompt",
+    "copyButtonSuccess": "Copied",
+    "breadcrumbNav": "Breadcrumb navigation",
+    "variableEditorRegion": "Variable input area",
+    "previewRegion": "Completed prompt preview",
+    "collectionFolderList": "Collection folder list",
+    "offlineBanner": "Offline notice"
+  },
+  "errors": {
+    "genericError": "Something went wrong. Try refreshing the page.",
+    "imageLoadError": "This image couldn't be loaded.",
+    "clipboardError": "Auto-copy failed. Please select and copy the text manually.",
+    "storageQuotaError": "Storage is full. Try removing some older prompts.",
+    "promptParseError": "This prompt looks a bit off. Let us reload it.",
+    "notFoundPrompt": "Prompt not found.",
+    "shareLinkInvalid": "This share link isn't valid. Browse the gallery instead.",
+    "offlineMessage": "Offline — showing prompts you already viewed.",
+    "indexeddbUnavailable": "Storage is limited in this browser. Using fallback storage instead."
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": {
+      "zero": "Start your first project",
+      "count": "{count} in progress · Auto-saved"
+    },
+    "search": {
+      "placeholder": "Search projects"
+    },
+    "sort": {
+      "recent": "Recently edited"
+    },
+    "empty": {
+      "message": "No projects yet. Create your first one!"
+    }
+  },
+  "templates": {
+    "title": "Templates",
+    "subtitle": {
+      "zero": "0 official · 0 mine",
+      "count": "0 official · {count} mine"
+    },
+    "saveAsTemplate": "Save current work as template",
+    "sections": {
+      "official": "Official Templates",
+      "mine": "My Templates",
+      "officialHint": "· Get started",
+      "mineCount": "· {count}"
+    },
+    "badge": {
+      "official": "Official",
+      "mine": "Mine"
+    },
+    "usageCount": "Used {count} times",
+    "empty": {
+      "official": "Coming soon",
+      "mine": "No saved templates yet. Use 'Save as template' from any project."
+    }
+  },
+  "library": {
+    "title": "Library",
+    "create": "Create",
+    "filter": {
+      "count": "Filter · 3"
+    },
+    "tabs": {
+      "popular": "Popular",
+      "recent": "Recent",
+      "following": "Following",
+      "feed": "My Feed"
+    },
+    "empty": {
+      "title": "No shared prompts yet",
+      "description": "Create your first creation and share it to the Library — it will appear here.",
+      "cta": "Start creating"
+    }
+  },
+  "capture": {
+    "title": "Share",
+    "dropzone": {
+      "title": "Upload image",
+      "formats": "PNG · JPG · WebP · max 8MB",
+      "choose": "Choose file",
+      "paste": "or paste with ⌘V from clipboard",
+      "choose-different": "Choose different file",
+      "drag-active": "Drop here"
+    },
+    "errors": {
+      "size": "File is too large (max 8MB)",
+      "format": "Unsupported format (PNG, JPG, WebP only)"
+    },
+    "fields": {
+      "title": {
+        "label": "Title",
+        "placeholder": "Rainy night in Seoul alley"
+      },
+      "description": {
+        "label": "Description",
+        "optional": "(optional)",
+        "placeholder": "Cinematic mood with neon reflections."
+      },
+      "categories": {
+        "label": "Categories",
+        "max": "max 6",
+        "add": "+ Add tag"
+      }
+    },
+    "toggle": {
+      "title": "Public · show in Library",
+      "subtitle": {
+        "public": "Anyone can view and remix (CC BY 4.0)",
+        "private": "Private — only you can see"
+      }
+    },
+    "cta": {
+      "share": "Share to Library",
+      "shared": "Shared to Library"
+    },
+    "attached": {
+      "heading": "Prompt auto-attached",
+      "meta": "Just created \"{title}\" · {count} variables",
+      "change": "Change",
+      "coming-soon": "Coming soon"
+    }
+  },
+  "portfolio": {
+    "follow": "Follow",
+    "unfollow": "Unfollow",
+    "stats": {
+      "creations": "creations",
+      "followers": "followers",
+      "likes": "likes"
+    },
+    "tabs": {
+      "all": "All",
+      "starred": "Starred",
+      "remixes": "Remixes",
+      "saved": "Saved"
+    },
+    "empty": {
+      "title": "No shared works yet",
+      "description": "Share your first creation to the Library and it will appear here too.",
+      "cta": "Create your first work"
+    }
+  },
+  "generator": {
+    "breadcrumb": {
+      "myProjects": "My Projects"
+    },
+    "toolbar": {
+      "save": "Save",
+      "saveShortcut": "⌘S",
+      "autoSave": "Auto-saved · 17s ago",
+      "saveAsTemplate": "Save as Template",
+      "openaiConnected": "OpenAI key connected"
+    },
+    "title": "Generator",
+    "subtitle": "GPT-Image 2 Prompt Schema DSL v1.0 · Fill in each section to assemble a structured JSON and final natural-language prompt.",
+    "tabs": {
+      "compact": "Compact",
+      "standard": "Standard",
+      "fullDsl": "Full DSL"
+    },
+    "template": {
+      "label": "Template",
+      "character": "Character Card",
+      "product": "Product",
+      "poster": "Poster",
+      "blank": "Blank"
+    },
+    "cards": {
+      "prompt": {
+        "label": "Prompt",
+        "placeholder": "I want to create a character card for a teen girl in a pastel lavender hoodie. Include full-body turnaround + expressions + accessories."
+      },
+      "ratio": {
+        "label": "Ratio",
+        "resolution": "Auto resolution"
+      },
+      "referenceImages": {
+        "label": "Reference Images",
+        "max": "max 5",
+        "dropHint": "Drag or click",
+        "dropFormats": "PNG · JPG · WebP"
+      },
+      "aiAuto": {
+        "label": "AI Auto-generate",
+        "cta": "Auto-generate"
+      },
+      "aiReview": {
+        "label": "AI Suggestion Review",
+        "counter": "11/12",
+        "actions": {
+          "accept": "Apply",
+          "edit": "Edit",
+          "ignore": "Ignore"
+        },
+        "expand": " more sections",
+        "summary": "Applied · In progress · Ignored",
+        "regenerate": "Regenerate",
+        "applySelected": "Apply to 10 selected sections"
+      }
+    },
+    "sections": {
+      "task": {
+        "label": "Task",
+        "fields": {
+          "type": "type",
+          "purpose": "purpose"
+        },
+        "meta": {
+          "quality": "quality: high · size: auto (1024×1024 / 1024×1536 / 1536×1024 auto-selected by ratio)"
+        }
+      },
+      "visual": {
+        "label": "Visual",
+        "fields": {
+          "coreConcept": "core_concept",
+          "aestheticKeywords": "aesthetic_keywords",
+          "aestheticKeywordsAdd": "+ Add"
+        }
+      },
+      "subject": {
+        "label": "Subject",
+        "fields": {
+          "mainSubject": "main_subject",
+          "identity": "identity",
+          "wardrobe": "wardrobe",
+          "props": "props · 5 items",
+          "consistencyRule": "consistency_rule",
+          "referenceLink": "1 reference image linked · identity_lock auto-activated"
+        }
+      },
+      "scene": {
+        "label": "Scene",
+        "fields": {
+          "location": "location",
+          "mood": "mood"
+        }
+      },
+      "layout": {
+        "label": "Layout",
+        "fields": {
+          "canvasType": "canvas_type",
+          "sections": "sections · count"
+        },
+        "subPanels": {
+          "turnaround": "Turnaround · 4 panels",
+          "expressions": "Expressions · 5 panels",
+          "accessories": "Accessories · 5 cutouts"
+        }
+      },
+      "style": {
+        "label": "Style"
+      },
+      "lighting": {
+        "label": "Lighting"
+      },
+      "color": {
+        "label": "Color"
+      },
+      "text": {
+        "label": "Text",
+        "fields": {
+          "title": "title",
+          "labels": "labels"
+        }
+      },
+      "constraints": {
+        "label": "Constraints · Negative",
+        "locks": {
+          "identity": "identity_lock",
+          "composition": "composition_lock",
+          "text": "text_lock",
+          "referenceAuto": "reference_lock · auto"
+        },
+        "fields": {
+          "mustInclude": "must_include",
+          "negative": "negative"
+        }
+      }
+    },
+    "bottom": {
+      "assemble": "Assemble DSL"
+    },
+    "output": {
+      "title": "Final Output",
+      "schema": {
+        "bullet1": "structured_prompt · 10 sections",
+        "bullet2": "arguments · editable_variables []",
+        "bullet3": "final_prompt · natural language string"
+      },
+      "tabs": {
+        "finalPrompt": "final_prompt",
+        "structuredPrompt": "structured_prompt",
+        "arguments": "arguments"
+      },
+      "structuredHeading": "structured_prompt · 10 sections fully reflected",
+      "argumentsHeading": "arguments · editable_variables (3 editable variables)",
+      "meta": {
+        "charCount": "1,284 chars",
+        "varCount": "3 variables",
+        "jsonSize": "JSON 2.1KB",
+        "full": "Show all"
+      },
+      "reassemble": "Reassemble",
+      "copyPromptOnly": "Copy prompt only",
+      "copyJson": "Copy full JSON",
+      "copyAndOpen": "Copy & open GPT-Image 2",
+      "uploadResult": "Upload result · Share to library"
+    },
+    "toasts": {
+      "saved": "Saved",
+      "copied": "Copied",
+      "templateComingSoon": "Coming soon",
+      "openaiConnected": "OpenAI connected",
+      "openaiDisconnected": "Disconnected"
+    },
+    "openai": {
+      "dialogTitle": "OpenAI Connection",
+      "dialogDescription": "OpenAI 연결",
+      "warningText": "Your API key is stored only in this browser. It is never sent to our servers.",
+      "apiKeyLabel": "API Key",
+      "apiKeyPlaceholder": "sk-...",
+      "modelLabel": "Model",
+      "modelPlaceholder": "Select model",
+      "connectedBadge": "OpenAI · {model} connected",
+      "disconnectedBadge": "OpenAI not connected",
+      "buttonSave": "Save",
+      "buttonConnect": "Connect",
+      "buttonDisconnect": "Disconnect",
+      "buttonCancel": "Cancel",
+      "errorKeyRequired": "Please enter your API key",
+      "showKey": "Show API key",
+      "hideKey": "Hide API key"
+    },
+    "saveDialog": {
+      "title": "Save Project",
+      "description": "Give your project a name. You can change it anytime.",
+      "nameLabel": "Project Name",
+      "namePlaceholder": "e.g. Pastel Character Card",
+      "buttonSave": "Save",
+      "buttonCancel": "Cancel",
+      "errorRequired": "Please enter a name",
+      "successToast": "Project '{name}' saved"
+    },
+    "referenceImages": {
+      "uploadLabel": "Upload reference image — drag or click",
+      "maxReached": "Max 5 images",
+      "removeImage": "Remove image",
+      "labelSubject": "Subject",
+      "labelStyle": "Style",
+      "labelComposition": "Composition",
+      "errorTooLarge": "File too large (max 8MB)",
+      "errorInvalidFormat": "Unsupported format (PNG, JPG, WebP only)"
+    }
+  }
+}

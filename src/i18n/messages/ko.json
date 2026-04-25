@@ -1,0 +1,589 @@
+{
+  "common": {
+    "appName": "Promptfolio",
+    "gallery": "갤러리",
+    "search": "검색",
+    "collection": "컬렉션",
+    "about": "소개",
+    "underConstruction": "준비 중",
+    "backToHome": "홈으로 돌아가기",
+    "theme": {
+      "light": "라이트 모드",
+      "dark": "다크 모드",
+      "system": "시스템 설정"
+    }
+  },
+  "nav": {
+    "gallery": "갤러리",
+    "collection": "내 컬렉션",
+    "about": "소개",
+    "searchTrigger": "검색",
+    "searchShortcut": "⌘K",
+    "logoAlt": "Promptfolio 홈으로",
+    "mobileMenuOpen": "메뉴 열기",
+    "mobileMenuClose": "메뉴 닫기",
+    "projects": "프로젝트",
+    "templates": "템플릿",
+    "library": "라이브러리",
+    "portfolio": "포트폴리오",
+    "searchPlaceholder": "프롬프트 검색…"
+  },
+  "home": {
+    "title": "마음에 드는 프롬프트를 고르고, 몇 글자만 바꾸면 끝.",
+    "subtitle": "GPT-Image 2 프롬프트를 모아뒀어요. 복사해서 ChatGPT에 붙여넣기만 하면 돼요.",
+    "cta": "프롬프트 둘러보기",
+    "ctaSecondary": "사용 방법 보기",
+    "sampleGridCaption": "인기 예제 모음",
+    "howItWorks": {
+      "sectionTitle": "이렇게 쓰면 돼요",
+      "step1Title": "고르세요",
+      "step1Description": "갤러리에서 마음에 드는 프롬프트를 골라요.",
+      "step2Title": "바꾸세요",
+      "step2Description": "변수 칸에 내 상황에 맞는 내용을 몇 글자 입력해요.",
+      "step3Title": "복사하세요",
+      "step3Description": "복사 버튼 한 번으로 완성된 프롬프트가 클립보드에 담겨요.",
+      "step4Title": "붙여넣으세요",
+      "step4Description": "ChatGPT, Midjourney, 어디든 붙여넣고 이미지를 만들어요."
+    },
+    "features": {
+      "galleryTitle": "Masonry 갤러리",
+      "galleryDescription": "이미지 비율 그대로 보여주는 갤러리예요. 썸네일, 피드, 릴스용 예제를 한눈에 훑을 수 있어요.",
+      "variableTitle": "변수 편집기",
+      "variableDescription": "프롬프트 안의 빈칸을 직접 채워보세요. 미리보기가 바로 바뀌어요.",
+      "collectionTitle": "내 컬렉션",
+      "collectionDescription": "마음에 드는 프롬프트에 별표를 눌러 저장해 두세요. 회원가입 없이도 내 브라우저에 안전하게 보관돼요.",
+      "searchTitle": "⌘K 빠른 검색",
+      "searchDescription": "⌘K 단축키로 어디서든 프롬프트를 바로 검색할 수 있어요."
+    },
+    "featured": {
+      "sectionTitle": "추천 프롬프트",
+      "viewAll": "전체 보기"
+    },
+    "ctaSection": {
+      "headline": "지금 바로 시작해 보세요.",
+      "description": "회원가입도, API 키도 필요 없어요. 갤러리에서 고르는 것부터 시작이에요.",
+      "button": "갤러리로 가기"
+    },
+    "footer": {
+      "logoCaption": "Promptfolio",
+      "tagline": "GPT-Image 2 프롬프트 모음",
+      "linkGallery": "갤러리",
+      "linkCollection": "내 컬렉션",
+      "linkAbout": "소개",
+      "linkContribute": "기여하기",
+      "legal": "콘텐츠 라이선스: CC BY 4.0 · 코드: MIT",
+      "madeWith": "오픈소스로 만들었어요"
+    }
+  },
+  "gallery": {
+    "title": "갤러리",
+    "description": "GPT-Image 2 프롬프트 예제 모음",
+    "searchPlaceholder": "프롬프트 제목, 내용으로 검색...",
+    "resultCount": "{{count}}개의 프롬프트",
+    "resultCountFiltered": "{{count}}개 찾았어요",
+    "filterLabel": "필터",
+    "filterReset": "필터 초기화",
+    "filterActive": "{{count}}개 필터 적용 중",
+    "filterAxisUseCase": "용도",
+    "filterAxisStyle": "스타일",
+    "filterAxisSubject": "주제",
+    "languageFilter": "언어",
+    "languageFilterAll": "전체",
+    "languageFilterKo": "한국어",
+    "languageFilterEn": "영어",
+    "empty": {
+      "title": "조건에 맞는 프롬프트가 아직 없어요.",
+      "description": "필터를 초기화하거나 다른 검색어를 입력해 보세요.",
+      "reset": "필터 초기화",
+      "allPrompts": "아직 등록된 프롬프트가 없어요. 첫 번째 기여자가 되어볼까요?",
+      "contribute": "프롬프트 추가하기"
+    },
+    "loadMore": "더 보기",
+    "loading": "불러오는 중...",
+    "imageErrorAlt": "이미지를 불러올 수 없어요",
+    "offlineWarning": "오프라인 모드 — 최근 본 프롬프트만 표시돼요.",
+    "filters": {
+      "useCases": "용도",
+      "styles": "스타일",
+      "subjects": "주제",
+      "language": "언어",
+      "languageAll": "전체"
+    },
+    "badge": {
+      "featured": "Featured",
+      "language": {
+        "ko": "Language-ko",
+        "en": "Language-en"
+      },
+      "raycast": "Raycast Friendly"
+    }
+  },
+  "search": {
+    "openShortcut": "검색 열기",
+    "placeholder": "프롬프트 제목·내용 검색...",
+    "empty": "일치하는 프롬프트가 없어요",
+    "viewAll": "모든 결과 보기"
+  },
+  "collection": {
+    "title": "내 컬렉션",
+    "description": "별표로 저장한 프롬프트 목록",
+    "star": "내 컬렉션에 저장",
+    "unstar": "컬렉션에서 제거",
+    "starred": "즐겨찾기에 추가했어요",
+    "unstarred": "즐겨찾기에서 제거했어요",
+    "folderDefault": "기본",
+    "folderNew": "새 폴더",
+    "folderNewPlaceholder": "폴더 이름을 입력하세요",
+    "empty": {
+      "title": "아직 담아둔 프롬프트가 없어요.",
+      "description": "마음에 드는 카드에서 별표를 눌러 보세요.",
+      "cta": "갤러리에서 고르러 가기"
+    },
+    "remove": "컬렉션에서 제거",
+    "removed": "컬렉션에서 삭제했어요",
+    "removeConfirm": "정말 제거할까요?",
+    "removeConfirmAction": "제거",
+    "removeCancel": "취소",
+    "itemOpen": "열기",
+    "itemSavedAt": "{{date}}에 저장",
+    "snapshotLabel": "저장된 변수값",
+    "lastEditedAt": "편집일",
+    "incognitoWarning": "시크릿 창에서는 창을 닫으면 저장된 프롬프트가 사라져요.",
+    "storageWarning": "저장 공간이 거의 찼어요. 오래된 항목을 정리해 보세요.",
+    "privateModeHint": "시크릿 창에서는 창을 닫으면 기록이 사라질 수 있어요",
+    "errors": {
+      "quotaExceeded": "저장 공간이 가득 찼어요. 오래된 항목을 정리해 주세요",
+      "unavailable": "브라우저가 저장 기능을 지원하지 않아요"
+    }
+  },
+  "detail": {
+    "backToGallery": "← 갤러리로 돌아가기",
+    "pageTitleSuffix": "— 프롬프트 상세",
+    "variablesSectionTitle": "변수 입력",
+    "variablesSectionDescription": "아래 칸을 채우면 프롬프트가 자동으로 완성돼요.",
+    "previewSectionTitle": "완성된 프롬프트",
+    "starButtonAdd": "내 컬렉션에 저장",
+    "starButtonRemove": "컬렉션에서 제거",
+    "authorLabel": "작성자",
+    "sourceLinkLabel": "원본 보기",
+    "categoryLabel": "카테고리",
+    "languageLabel": "언어",
+    "raycastHint": "이 프롬프트는 Raycast에서도 사용할 수 있어요.",
+    "notFoundTitle": "프롬프트를 찾을 수 없어요.",
+    "notFoundDescription": "삭제됐거나 주소가 잘못됐을 수 있어요.",
+    "notFoundAction": "갤러리로 돌아가기",
+    "variables": {
+      "heading": "변수 편집",
+      "empty": "이 프롬프트에는 편집 가능한 변수가 없어요"
+    },
+    "preview": {
+      "heading": "완성된 프롬프트"
+    },
+    "metadata": {
+      "author": "작성자",
+      "source": "원본",
+      "createdAt": "작성일"
+    }
+  },
+  "editor": {
+    "copy": "복사",
+    "copySuccess": "복사 완료",
+    "copiedToast": "복사 완료",
+    "copiedToastDescription": "ChatGPT나 원하는 도구에 붙여넣으세요.",
+    "copyButtonIconLabel": "프롬프트 복사",
+    "copyFailed": "복사에 실패했어요. 텍스트를 직접 선택해 복사해 주세요",
+    "copyFallbackBanner": "텍스트를 수동으로 선택해 복사해 주세요.",
+    "manualCopyHint": "텍스트를 수동으로 선택해 복사하세요",
+    "variablePlaceholder": "{{variableName}} 입력...",
+    "variableNoDefaultHint": "기본값이 없어요. 비워두면 원문 그대로 복사돼요."
+  },
+  "about": {
+    "title": "Promptfolio 소개",
+    "pageTitle": "소개",
+    "description": "Promptfolio는 GPT-Image 2 프롬프트를 모아두고, 고르고, 바로 사용할 수 있게 도와주는 오픈소스 웹앱이에요.",
+    "contributeTitle": "프롬프트 추가하기",
+    "contributeDescription": "GitHub Issue 하나로 프롬프트를 추가할 수 있어요. PR은 필요 없어요.",
+    "contributeAction": "GitHub에서 추가하기",
+    "license": "콘텐츠 라이선스: CC BY 4.0 · 코드: MIT",
+    "opensource": "이 프로젝트는 오픈소스입니다",
+    "phase1": "Phase 1 기능",
+    "features": {
+      "gallery": "프롬프트 갤러리 및 검색",
+      "editor": "프롬프트 상세 뷰어 및 에디터",
+      "collection": "개인 컬렉션 관리",
+      "i18n": "한국어 / 영어 지원"
+    }
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "description": "요청하신 페이지가 존재하지 않습니다",
+    "backHome": "홈으로 돌아가기"
+  },
+  "a11y": {
+    "galleryGrid": "프롬프트 갤러리",
+    "filterPanel": "프롬프트 필터",
+    "searchInput": "프롬프트 검색",
+    "commandPalette": "빠른 검색 — ⌘K로 열기",
+    "starButtonStarred": "컬렉션에서 제거",
+    "starButtonUnstarred": "내 컬렉션에 저장",
+    "themeToggleToDark": "다크 모드로 전환",
+    "themeToggleToLight": "라이트 모드로 전환",
+    "languageSelector": "언어 선택",
+    "promptImage": "프롬프트 예제 이미지",
+    "copyButton": "프롬프트 복사",
+    "copyButtonSuccess": "복사 완료",
+    "breadcrumbNav": "이동 경로",
+    "variableEditorRegion": "변수 입력 영역",
+    "previewRegion": "완성된 프롬프트 미리보기",
+    "collectionFolderList": "컬렉션 폴더 목록",
+    "offlineBanner": "오프라인 알림"
+  },
+  "errors": {
+    "genericError": "잠시 문제가 생겼어요. 새로고침하면 나을 거예요.",
+    "imageLoadError": "이미지를 불러올 수 없어요.",
+    "clipboardError": "자동 복사에 실패했어요. 텍스트를 직접 선택해서 복사해 주세요.",
+    "storageQuotaError": "저장 공간이 꽉 찼어요. 오래된 프롬프트를 제거해 보세요.",
+    "promptParseError": "이 프롬프트가 조금 이상해요. 다시 불러올게요.",
+    "notFoundPrompt": "해당 프롬프트를 찾을 수 없어요.",
+    "shareLinkInvalid": "공유 링크가 유효하지 않아요. 갤러리에서 직접 찾아볼까요?",
+    "offlineMessage": "오프라인 모드 — 최근 본 프롬프트만 표시돼요.",
+    "indexeddbUnavailable": "이 브라우저에서는 저장 기능이 제한돼요. localStorage를 대신 사용할게요."
+  },
+  "projects": {
+    "title": "프로젝트",
+    "subtitle": {
+      "zero": "새 프로젝트를 시작해보세요",
+      "count": "{count}개 작업 중 · 자동 저장됨"
+    },
+    "search": {
+      "placeholder": "프로젝트 검색"
+    },
+    "sort": {
+      "recent": "최근 작업 순"
+    },
+    "empty": {
+      "message": "아직 작업 중인 프로젝트가 없어요. 새 프로젝트를 만들어 보세요."
+    }
+  },
+  "templates": {
+    "title": "템플릿",
+    "subtitle": {
+      "zero": "공식 0개 · 내 템플릿 0개",
+      "count": "공식 0개 · 내 템플릿 {count}개"
+    },
+    "saveAsTemplate": "현재 작업을 템플릿으로",
+    "sections": {
+      "official": "공식 템플릿",
+      "mine": "내 템플릿",
+      "officialHint": "· 바로 시작하기",
+      "mineCount": "· {count}개"
+    },
+    "badge": {
+      "official": "공식",
+      "mine": "내 것"
+    },
+    "usageCount": "{count}회 사용",
+    "empty": {
+      "official": "공식 템플릿이 준비되는 중이에요. 조금만 기다려주세요.",
+      "mine": "아직 저장한 템플릿이 없어요. 프로젝트의 '템플릿으로 저장' 버튼을 사용해 보세요."
+    }
+  },
+  "library": {
+    "title": "라이브러리",
+    "create": "만들기",
+    "filter": {
+      "count": "필터 · 3개"
+    },
+    "tabs": {
+      "popular": "인기",
+      "recent": "최신",
+      "following": "팔로잉",
+      "feed": "내 피드"
+    },
+    "empty": {
+      "title": "아직 공유된 프롬프트가 없어요",
+      "description": "첫 번째 크리에이션을 만들어 보세요. 라이브러리에 공유하면 이곳에 나타나요.",
+      "cta": "만들기 시작하기"
+    }
+  },
+  "capture": {
+    "title": "공유",
+    "dropzone": {
+      "title": "이미지 업로드",
+      "formats": "PNG · JPG · WebP · 최대 8MB",
+      "choose": "파일 선택",
+      "paste": "또는 ⌘V 로 클립보드에서 붙여넣기",
+      "choose-different": "다른 파일 선택",
+      "drag-active": "여기에 놓으세요"
+    },
+    "errors": {
+      "size": "파일이 너무 큽니다 (최대 8MB)",
+      "format": "지원하지 않는 형식이에요 (PNG, JPG, WebP만)"
+    },
+    "fields": {
+      "title": {
+        "label": "제목",
+        "placeholder": "비 오는 날의 서울 골목"
+      },
+      "description": {
+        "label": "설명",
+        "optional": "(선택)",
+        "placeholder": "시네마틱한 분위기로 뽑았어요. 네온 반사가 포인트."
+      },
+      "categories": {
+        "label": "카테고리",
+        "max": "최대 6개",
+        "add": "+ 태그 추가"
+      }
+    },
+    "toggle": {
+      "title": "공개 · 라이브러리에 노출",
+      "subtitle": {
+        "public": "누구나 볼 수 있고 리믹스할 수 있어요 (CC BY 4.0)",
+        "private": "비공개 — 본인만 볼 수 있어요"
+      }
+    },
+    "cta": {
+      "share": "라이브러리 공유",
+      "shared": "라이브러리에 공유했어요"
+    },
+    "attached": {
+      "heading": "프롬프트 자동 첨부됨",
+      "meta": "방금 생성한 \"{title}\" · 변수 {count}개",
+      "change": "변경",
+      "coming-soon": "곧 지원해요"
+    }
+  },
+  "portfolio": {
+    "follow": "팔로우",
+    "unfollow": "팔로우 취소",
+    "stats": {
+      "creations": "크리에이션",
+      "followers": "팔로워",
+      "likes": "좋아요"
+    },
+    "tabs": {
+      "all": "전체",
+      "starred": "즐겨찾기",
+      "remixes": "리믹스",
+      "saved": "저장됨"
+    },
+    "empty": {
+      "title": "아직 공유된 작품이 없어요",
+      "description": "첫 작품을 라이브러리에 공유하면 여기에도 자동으로 추가돼요.",
+      "cta": "첫 작품 만들기"
+    }
+  },
+  "generator": {
+    "breadcrumb": {
+      "myProjects": "내 프로젝트"
+    },
+    "toolbar": {
+      "save": "저장",
+      "saveShortcut": "⌘S",
+      "autoSave": "자동 저장됨 · 17초 전",
+      "saveAsTemplate": "템플릿으로 저장",
+      "openaiConnected": "OpenAI 키 연결됨"
+    },
+    "title": "Generator",
+    "subtitle": "GPT-Image 2 Prompt Schema DSL v1.0 · 섹션을 채우면 구조화 JSON과 최종 자연어 프롬프트가 함께 조립됩니다.",
+    "tabs": {
+      "compact": "Compact",
+      "standard": "Standard",
+      "fullDsl": "Full DSL"
+    },
+    "template": {
+      "label": "템플릿",
+      "character": "캐릭터 카드",
+      "product": "제품",
+      "poster": "포스터",
+      "blank": "빈 템플릿"
+    },
+    "cards": {
+      "prompt": {
+        "label": "프롬프트",
+        "placeholder": "파스텔 라벤더 후드티를 입은 십 대 소녀 캐릭터 카드를 만들고 싶어. 전신 턴어라운드 + 표정 + 액세서리 포함."
+      },
+      "ratio": {
+        "label": "비율",
+        "resolution": "해상도 자동"
+      },
+      "referenceImages": {
+        "label": "참조 이미지",
+        "max": "최대 5장",
+        "dropHint": "드래그 또는 클릭",
+        "dropFormats": "PNG · JPG · WebP"
+      },
+      "aiAuto": {
+        "label": "AI 자동 생성",
+        "cta": "자동 생성"
+      },
+      "aiReview": {
+        "label": "AI 제안 검토",
+        "counter": "11/12",
+        "actions": {
+          "accept": "반영",
+          "edit": "수정",
+          "ignore": "무시"
+        },
+        "expand": "개 섹션 더 보기",
+        "summary": "반영 · 수정 중 · 무시",
+        "regenerate": "다시 생성",
+        "applySelected": "선택한 10개 섹션에 반영"
+      }
+    },
+    "sections": {
+      "task": {
+        "label": "Task",
+        "fields": {
+          "type": "type",
+          "purpose": "purpose"
+        },
+        "meta": {
+          "quality": "quality: high · size: auto (비율에 따라 1024×1024 / 1024×1536 / 1536×1024 자동 선택)"
+        }
+      },
+      "visual": {
+        "label": "Visual",
+        "fields": {
+          "coreConcept": "core_concept",
+          "aestheticKeywords": "aesthetic_keywords",
+          "aestheticKeywordsAdd": "+ 추가"
+        }
+      },
+      "subject": {
+        "label": "Subject",
+        "fields": {
+          "mainSubject": "main_subject",
+          "identity": "identity",
+          "wardrobe": "wardrobe",
+          "props": "props · 5개",
+          "consistencyRule": "consistency_rule",
+          "referenceLink": "참조 이미지 1개 연결됨 · identity_lock 자동 활성화"
+        }
+      },
+      "scene": {
+        "label": "Scene",
+        "fields": {
+          "location": "location",
+          "mood": "mood"
+        }
+      },
+      "layout": {
+        "label": "Layout",
+        "fields": {
+          "canvasType": "canvas_type",
+          "sections": "sections · count"
+        },
+        "subPanels": {
+          "turnaround": "Turnaround · 4 패널",
+          "expressions": "표정 · 5 패널",
+          "accessories": "액세서리 · 5 컷아웃"
+        }
+      },
+      "style": {
+        "label": "Style"
+      },
+      "lighting": {
+        "label": "Lighting"
+      },
+      "color": {
+        "label": "Color"
+      },
+      "text": {
+        "label": "Text",
+        "fields": {
+          "title": "title",
+          "labels": "labels"
+        }
+      },
+      "constraints": {
+        "label": "Constraints · Negative",
+        "locks": {
+          "identity": "identity_lock",
+          "composition": "composition_lock",
+          "text": "text_lock",
+          "referenceAuto": "reference_lock · auto"
+        },
+        "fields": {
+          "mustInclude": "must_include",
+          "negative": "negative"
+        }
+      }
+    },
+    "bottom": {
+      "assemble": "DSL 조립"
+    },
+    "output": {
+      "title": "Final Output",
+      "schema": {
+        "bullet1": "structured_prompt · 10 섹션",
+        "bullet2": "arguments · editable_variables []",
+        "bullet3": "final_prompt · 자연어 문자열"
+      },
+      "tabs": {
+        "finalPrompt": "final_prompt",
+        "structuredPrompt": "structured_prompt",
+        "arguments": "arguments"
+      },
+      "structuredHeading": "structured_prompt · 10개 섹션 완전 반영",
+      "argumentsHeading": "arguments · editable_variables (편집 가능 변수 3개)",
+      "meta": {
+        "charCount": "1,284자",
+        "varCount": "변수 3개",
+        "jsonSize": "JSON 2.1KB",
+        "full": "전체 표시"
+      },
+      "reassemble": "다시 조립",
+      "copyPromptOnly": "프롬프트만 복사",
+      "copyJson": "전체 JSON 복사",
+      "copyAndOpen": "복사하고 GPT-Image 2 열기",
+      "uploadResult": "결과 이미지 업로드 · 라이브러리 공유"
+    },
+    "toasts": {
+      "saved": "저장됐어요",
+      "copied": "복사됐어요",
+      "templateComingSoon": "곧 지원해요",
+      "openaiConnected": "OpenAI 연결됐어요",
+      "openaiDisconnected": "연결이 해제됐어요"
+    },
+    "openai": {
+      "dialogTitle": "OpenAI 연결",
+      "dialogDescription": "OpenAI Connection",
+      "warningText": "API 키는 이 브라우저에만 저장돼요. 서버로 전송되지 않습니다.",
+      "apiKeyLabel": "API 키",
+      "apiKeyPlaceholder": "sk-...",
+      "modelLabel": "모델",
+      "modelPlaceholder": "모델 선택",
+      "connectedBadge": "OpenAI · {model} 연결됨",
+      "disconnectedBadge": "OpenAI 연결 안 됨",
+      "buttonSave": "저장",
+      "buttonConnect": "연결",
+      "buttonDisconnect": "연결 해제",
+      "buttonCancel": "취소",
+      "errorKeyRequired": "API 키를 입력해 주세요",
+      "showKey": "API 키 보기",
+      "hideKey": "API 키 숨기기"
+    },
+    "saveDialog": {
+      "title": "프로젝트 저장",
+      "description": "프로젝트 이름을 정해주세요. 나중에 언제든 바꿀 수 있어요.",
+      "nameLabel": "프로젝트 이름",
+      "namePlaceholder": "예: 파스텔 캐릭터 카드",
+      "buttonSave": "저장",
+      "buttonCancel": "취소",
+      "errorRequired": "이름을 입력해 주세요",
+      "successToast": "'{name}' 프로젝트가 저장됐어요"
+    },
+    "referenceImages": {
+      "uploadLabel": "참조 이미지 업로드 — 드래그 또는 클릭",
+      "maxReached": "최대 5장",
+      "removeImage": "이미지 제거",
+      "labelSubject": "피사체",
+      "labelStyle": "스타일",
+      "labelComposition": "구도",
+      "errorTooLarge": "파일이 너무 큽니다 (최대 8MB)",
+      "errorInvalidFormat": "지원하지 않는 형식이에요 (PNG, JPG, WebP만)"
+    }
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-25T03:50:23.416Z",
+  "prompts": [
+    {
+      "id": "watercolor-portrait-en",
+      "title": "Soft Watercolor Portrait",
+      "description": "Dreamy watercolor-style portrait with pastel tones, perfect for profile pictures or art prints.",
+      "content": "Watercolor portrait of {argument name=\"subject\" default=\"a young woman\"}, soft pastel tones, {argument name=\"background\" default=\"blurred spring garden\"}, delicate brushstrokes, translucent layers, artistic.",
+      "language": "en",
+      "featured": true,
+      "author": {
+        "name": "Promptfolio Team"
+      },
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "profile-avatar"
+        ],
+        "styles": [
+          "watercolor",
+          "illustration"
+        ],
+        "subjects": [
+          "portrait-selfie"
+        ]
+      },
+      "createdAt": "2026-04-10T10:00:00Z"
+    },
+    {
+      "id": "social-influencer-en",
+      "title": "Social Media Influencer Shot",
+      "description": "Clean and vibrant lifestyle photo for Instagram and social media posts featuring an influencer look.",
+      "content": "Lifestyle photo of {argument name=\"person\" default=\"a stylish influencer\"}, {argument name=\"location\" default=\"minimalist coffee shop\"}, warm tones, natural light, candid pose, Instagram aesthetic.",
+      "language": "en",
+      "featured": false,
+      "author": {
+        "name": "Promptfolio Team",
+        "link": "https://promptfolio.app"
+      },
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "social-media-post"
+        ],
+        "styles": [
+          "photography"
+        ],
+        "subjects": [
+          "influencer-model"
+        ]
+      },
+      "createdAt": "2026-04-11T12:00:00Z"
+    },
+    {
+      "id": "pixel-game-asset-en",
+      "title": "Pixel Art Game Character",
+      "description": "Retro 16-bit pixel art character sprite for game assets and indie game development.",
+      "content": "16-bit pixel art sprite of {argument name=\"character\" default=\"a knight warrior\"}, {argument name=\"pose\" default=\"idle stance\"}, vibrant pixel palette, game asset style, transparent background.",
+      "language": "en",
+      "featured": false,
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "game-asset"
+        ],
+        "styles": [
+          "pixel-art"
+        ],
+        "subjects": [
+          "character"
+        ]
+      },
+      "createdAt": "2026-04-14T09:30:00Z",
+      "needReferenceImages": true
+    },
+    {
+      "id": "food-social-en",
+      "title": "Gourmet Food Photography",
+      "description": "Mouthwatering overhead food photography for restaurant menus and food blogs.",
+      "content": "Overhead gourmet food photography of {argument name=\"dish\" default=\"avocado toast with poached egg\"}, {argument name=\"props\" default=\"white ceramic plate, linen napkin\"}, soft natural light, shallow depth of field.",
+      "language": "en",
+      "featured": false,
+      "author": {
+        "name": "Promptfolio Team"
+      },
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "social-media-post",
+          "e-commerce-main-image"
+        ],
+        "styles": [
+          "photography",
+          "minimalism"
+        ],
+        "subjects": [
+          "food-drink"
+        ]
+      },
+      "createdAt": "2026-04-16T11:00:00Z"
+    },
+    {
+      "id": "isometric-app-ui-en",
+      "title": "Isometric App UI Illustration",
+      "description": "Clean isometric illustration of a mobile app interface for marketing and App Store visuals.",
+      "content": "Isometric 3D illustration of {argument name=\"app\" default=\"a fitness tracking app\"} interface, {argument name=\"color_scheme\" default=\"blue and white gradient\"}, clean design, floating UI elements, tech startup style.",
+      "language": "en",
+      "featured": false,
+      "author": {
+        "name": "Promptfolio Team",
+        "link": "https://promptfolio.app"
+      },
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "app-web-design"
+        ],
+        "styles": [
+          "isometric",
+          "3d-render"
+        ],
+        "subjects": [
+          "diagram-chart"
+        ]
+      },
+      "createdAt": "2026-04-19T15:00:00Z"
+    },
+    {
+      "id": "cinematic-portrait-ko",
+      "title": "시네마틱 인물 포트레이트",
+      "description": "영화 스틸 감성의 인물 포트레이트. 창가의 자연광과 35mm 필름 질감.",
+      "content": "A cinematic portrait of {argument name=\"subject\" default=\"a thoughtful woman\"} near a window, {argument name=\"lighting\" default=\"soft natural morning light\"}, 35mm film grain, shallow depth of field, muted color palette.",
+      "language": "ko",
+      "featured": true,
+      "author": {
+        "name": "Promptfolio Team"
+      },
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "profile-avatar"
+        ],
+        "styles": [
+          "photography",
+          "cinematic-film-still"
+        ],
+        "subjects": [
+          "portrait-selfie"
+        ]
+      },
+      "createdAt": "2026-04-12T09:00:00Z"
+    },
+    {
+      "id": "anime-character-ko",
+      "title": "애니메이션 캐릭터 일러스트",
+      "description": "밝고 생동감 넘치는 애니메이션 스타일의 오리지널 캐릭터. SNS 프로필 또는 팬아트에 적합.",
+      "content": "Anime-style illustration of {argument name=\"character\" default=\"a brave young hero\"}, {argument name=\"outfit\" default=\"school uniform\"}, vibrant colors, clean line art, expressive eyes, white background.",
+      "language": "ko",
+      "featured": false,
+      "author": {
+        "name": "Promptfolio Team"
+      },
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "profile-avatar",
+          "social-media-post"
+        ],
+        "styles": [
+          "anime-manga",
+          "illustration"
+        ],
+        "subjects": [
+          "character"
+        ]
+      },
+      "createdAt": "2026-04-13T14:00:00Z"
+    },
+    {
+      "id": "product-marketing-ko",
+      "title": "제품 마케팅 비주얼",
+      "description": "고급스러운 배경 위에 제품을 돋보이게 하는 상업 광고 스타일 이미지.",
+      "content": "Commercial product photo of {argument name=\"product\" default=\"a perfume bottle\"} on {argument name=\"surface\" default=\"white marble surface\"}, {argument name=\"mood\" default=\"soft studio lighting\"}, clean shadows, high-end advertisement style.",
+      "language": "ko",
+      "featured": false,
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "product-marketing",
+          "e-commerce-main-image"
+        ],
+        "styles": [
+          "photography",
+          "minimalism"
+        ],
+        "subjects": [
+          "product"
+        ]
+      },
+      "createdAt": "2026-04-15T10:30:00Z",
+      "needReferenceImages": true
+    },
+    {
+      "id": "youtube-thumbnail-ko",
+      "title": "유튜브 썸네일 임팩트 디자인",
+      "description": "클릭률을 높이는 강렬한 색감과 레이아웃의 유튜브 썸네일.",
+      "content": "YouTube thumbnail design, bold title text '{argument name=\"title\" default=\"TOP 10 SECRETS\"}', {argument name=\"style\" default=\"dramatic lighting\"}, high contrast colors, eye-catching composition, 16:9 aspect ratio.",
+      "language": "ko",
+      "featured": false,
+      "author": {
+        "name": "Promptfolio Team"
+      },
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "youtube-thumbnail"
+        ],
+        "styles": [
+          "illustration",
+          "retro-vintage"
+        ],
+        "subjects": [
+          "text-typography"
+        ]
+      },
+      "createdAt": "2026-04-17T08:00:00Z"
+    },
+    {
+      "id": "event-poster-ko",
+      "title": "이벤트 포스터 디자인",
+      "description": "문화 행사나 클럽 이벤트를 위한 사이버펑크 감성의 포스터.",
+      "content": "Cyberpunk event poster for '{argument name=\"event\" default=\"NEON FESTIVAL 2026\"}', neon lights, dark urban background, glitch effects, futuristic typography, {argument name=\"color\" default=\"purple and cyan\"}.",
+      "language": "ko",
+      "featured": false,
+      "sourceMedia": [
+        "/images/codex-image-20260423-160752.png"
+      ],
+      "categories": {
+        "useCases": [
+          "poster-flyer"
+        ],
+        "styles": [
+          "cyberpunk-sci-fi",
+          "illustration"
+        ],
+        "subjects": [
+          "cityscape-street"
+        ]
+      },
+      "createdAt": "2026-04-18T16:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "profile-avatar",
+      "axis": "useCase",
+      "label": {
+        "ko": "프로필/아바타",
+        "en": "Profile/Avatar"
+      },
+      "slug": "profile-avatar"
+    },
+    {
+      "id": "social-media-post",
+      "axis": "useCase",
+      "label": {
+        "ko": "소셜 미디어 포스트",
+        "en": "Social Media Post"
+      },
+      "slug": "social-media-post"
+    },
+    {
+      "id": "infographic-edu-visual",
+      "axis": "useCase",
+      "label": {
+        "ko": "인포그래픽/교육 비주얼",
+        "en": "Infographic/Edu Visual"
+      },
+      "slug": "infographic-edu-visual"
+    },
+    {
+      "id": "youtube-thumbnail",
+      "axis": "useCase",
+      "label": {
+        "ko": "유튜브 썸네일",
+        "en": "YouTube Thumbnail"
+      },
+      "slug": "youtube-thumbnail"
+    },
+    {
+      "id": "comic-storyboard",
+      "axis": "useCase",
+      "label": {
+        "ko": "만화/스토리보드",
+        "en": "Comic/Storyboard"
+      },
+      "slug": "comic-storyboard"
+    },
+    {
+      "id": "product-marketing",
+      "axis": "useCase",
+      "label": {
+        "ko": "제품 마케팅",
+        "en": "Product Marketing"
+      },
+      "slug": "product-marketing"
+    },
+    {
+      "id": "e-commerce-main-image",
+      "axis": "useCase",
+      "label": {
+        "ko": "이커머스 대표 이미지",
+        "en": "E-commerce Main Image"
+      },
+      "slug": "e-commerce-main-image"
+    },
+    {
+      "id": "game-asset",
+      "axis": "useCase",
+      "label": {
+        "ko": "게임 에셋",
+        "en": "Game Asset"
+      },
+      "slug": "game-asset"
+    },
+    {
+      "id": "poster-flyer",
+      "axis": "useCase",
+      "label": {
+        "ko": "포스터/플라이어",
+        "en": "Poster/Flyer"
+      },
+      "slug": "poster-flyer"
+    },
+    {
+      "id": "app-web-design",
+      "axis": "useCase",
+      "label": {
+        "ko": "앱/웹 디자인",
+        "en": "App/Web Design"
+      },
+      "slug": "app-web-design"
+    },
+    {
+      "id": "photography",
+      "axis": "style",
+      "label": {
+        "ko": "사진",
+        "en": "Photography"
+      },
+      "slug": "photography"
+    },
+    {
+      "id": "cinematic-film-still",
+      "axis": "style",
+      "label": {
+        "ko": "시네마틱/필름 스틸",
+        "en": "Cinematic/Film Still"
+      },
+      "slug": "cinematic-film-still"
+    },
+    {
+      "id": "anime-manga",
+      "axis": "style",
+      "label": {
+        "ko": "애니메이션/만화",
+        "en": "Anime/Manga"
+      },
+      "slug": "anime-manga"
+    },
+    {
+      "id": "illustration",
+      "axis": "style",
+      "label": {
+        "ko": "일러스트레이션",
+        "en": "Illustration"
+      },
+      "slug": "illustration"
+    },
+    {
+      "id": "sketch-line-art",
+      "axis": "style",
+      "label": {
+        "ko": "스케치/선화",
+        "en": "Sketch/Line Art"
+      },
+      "slug": "sketch-line-art"
+    },
+    {
+      "id": "comic-graphic-novel",
+      "axis": "style",
+      "label": {
+        "ko": "코믹/그래픽 노블",
+        "en": "Comic/Graphic Novel"
+      },
+      "slug": "comic-graphic-novel"
+    },
+    {
+      "id": "3d-render",
+      "axis": "style",
+      "label": {
+        "ko": "3D 렌더",
+        "en": "3D Render"
+      },
+      "slug": "3d-render"
+    },
+    {
+      "id": "chibi-q-style",
+      "axis": "style",
+      "label": {
+        "ko": "치비/Q스타일",
+        "en": "Chibi/Q-Style"
+      },
+      "slug": "chibi-q-style"
+    },
+    {
+      "id": "isometric",
+      "axis": "style",
+      "label": {
+        "ko": "아이소메트릭",
+        "en": "Isometric"
+      },
+      "slug": "isometric"
+    },
+    {
+      "id": "pixel-art",
+      "axis": "style",
+      "label": {
+        "ko": "픽셀 아트",
+        "en": "Pixel Art"
+      },
+      "slug": "pixel-art"
+    },
+    {
+      "id": "oil-painting",
+      "axis": "style",
+      "label": {
+        "ko": "유화",
+        "en": "Oil Painting"
+      },
+      "slug": "oil-painting"
+    },
+    {
+      "id": "watercolor",
+      "axis": "style",
+      "label": {
+        "ko": "수채화",
+        "en": "Watercolor"
+      },
+      "slug": "watercolor"
+    },
+    {
+      "id": "ink-chinese-style",
+      "axis": "style",
+      "label": {
+        "ko": "수묵/동양화",
+        "en": "Ink/Chinese Style"
+      },
+      "slug": "ink-chinese-style"
+    },
+    {
+      "id": "retro-vintage",
+      "axis": "style",
+      "label": {
+        "ko": "레트로/빈티지",
+        "en": "Retro/Vintage"
+      },
+      "slug": "retro-vintage"
+    },
+    {
+      "id": "cyberpunk-sci-fi",
+      "axis": "style",
+      "label": {
+        "ko": "사이버펑크/SF",
+        "en": "Cyberpunk/Sci-Fi"
+      },
+      "slug": "cyberpunk-sci-fi"
+    },
+    {
+      "id": "minimalism",
+      "axis": "style",
+      "label": {
+        "ko": "미니멀리즘",
+        "en": "Minimalism"
+      },
+      "slug": "minimalism"
+    },
+    {
+      "id": "portrait-selfie",
+      "axis": "subject",
+      "label": {
+        "ko": "인물/셀피",
+        "en": "Portrait/Selfie"
+      },
+      "slug": "portrait-selfie"
+    },
+    {
+      "id": "influencer-model",
+      "axis": "subject",
+      "label": {
+        "ko": "인플루언서/모델",
+        "en": "Influencer/Model"
+      },
+      "slug": "influencer-model"
+    },
+    {
+      "id": "character",
+      "axis": "subject",
+      "label": {
+        "ko": "캐릭터",
+        "en": "Character"
+      },
+      "slug": "character"
+    },
+    {
+      "id": "group-couple",
+      "axis": "subject",
+      "label": {
+        "ko": "그룹/커플",
+        "en": "Group/Couple"
+      },
+      "slug": "group-couple"
+    },
+    {
+      "id": "product",
+      "axis": "subject",
+      "label": {
+        "ko": "제품",
+        "en": "Product"
+      },
+      "slug": "product"
+    },
+    {
+      "id": "food-drink",
+      "axis": "subject",
+      "label": {
+        "ko": "음식/음료",
+        "en": "Food/Drink"
+      },
+      "slug": "food-drink"
+    },
+    {
+      "id": "fashion-item",
+      "axis": "subject",
+      "label": {
+        "ko": "패션 아이템",
+        "en": "Fashion Item"
+      },
+      "slug": "fashion-item"
+    },
+    {
+      "id": "animal-creature",
+      "axis": "subject",
+      "label": {
+        "ko": "동물/생명체",
+        "en": "Animal/Creature"
+      },
+      "slug": "animal-creature"
+    },
+    {
+      "id": "vehicle",
+      "axis": "subject",
+      "label": {
+        "ko": "차량",
+        "en": "Vehicle"
+      },
+      "slug": "vehicle"
+    },
+    {
+      "id": "architecture-interior",
+      "axis": "subject",
+      "label": {
+        "ko": "건축/인테리어",
+        "en": "Architecture/Interior"
+      },
+      "slug": "architecture-interior"
+    },
+    {
+      "id": "landscape-nature",
+      "axis": "subject",
+      "label": {
+        "ko": "풍경/자연",
+        "en": "Landscape/Nature"
+      },
+      "slug": "landscape-nature"
+    },
+    {
+      "id": "cityscape-street",
+      "axis": "subject",
+      "label": {
+        "ko": "도시/거리",
+        "en": "Cityscape/Street"
+      },
+      "slug": "cityscape-street"
+    },
+    {
+      "id": "diagram-chart",
+      "axis": "subject",
+      "label": {
+        "ko": "다이어그램/차트",
+        "en": "Diagram/Chart"
+      },
+      "slug": "diagram-chart"
+    },
+    {
+      "id": "text-typography",
+      "axis": "subject",
+      "label": {
+        "ko": "텍스트/타이포그래피",
+        "en": "Text/Typography"
+      },
+      "slug": "text-typography"
+    },
+    {
+      "id": "abstract-background",
+      "axis": "subject",
+      "label": {
+        "ko": "추상/배경",
+        "en": "Abstract/Background"
+      },
+      "slug": "abstract-background"
+    }
+  ]
+}

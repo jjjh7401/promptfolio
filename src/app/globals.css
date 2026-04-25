@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+/* ===================================================
+   디자인 토큰 — Pencil 설계 기준 (pencil-extracted.md §1)
+   Inter 폰트 + 배지용 accent 색상 포함
+   =================================================== */
+@theme {
+  /* ─── 배경 (Background) ─── */
+  --color-bg-primary:    #FFFFFF;   /* 페이지 배경 */
+  --color-bg-secondary:  #FAFAFA;   /* 서페이스 대체 */
+  --color-bg-tertiary:   #F4F4F5;   /* 입력 필드, 코드 블록 bg */
+  --color-bg-inverse:    #0A0A0A;   /* 다크 오버레이 */
+
+  /* ─── 전경 텍스트 (Foreground) ─── */
+  --color-fg-primary:      #18181B;  /* 헤딩, 주요 텍스트 */
+  --color-fg-secondary:    #52525B;  /* 보조 본문 */
+  --color-fg-muted:        #71717A;  /* 메타, 캡션, nav 비활성 */
+  --color-fg-placeholder:  #A1A1AA;  /* 입력 플레이스홀더 */
+
+  /* ─── 테두리 (Border) ─── */
+  --color-border:       #E4E4E7;  /* 카드/컴포넌트 보더 */
+  --color-border-light: #F4F4F5;  /* 미세 구분선 */
+
+  /* ─── 배지 전용 Accent (BADGE/CHIP 전용 — 페이지 배경에 사용 금지) ─── */
+  --color-accent-blue:         #3B82F6;  /* Language 배지 FG */
+  --color-accent-blue-light:   #EFF6FF;  /* Language 배지 BG */
+  --color-accent-indigo:       #6366F1;  /* Raycast Friendly FG */
+  --color-accent-indigo-light: #EEF2FF;  /* Raycast Friendly BG */
+  --color-accent-yellow:       #F59E0B;  /* Featured 배지 FG */
+  --color-accent-yellow-light: #FEF3C7;  /* Featured 배지 BG */
+
+  /* ─── 상태 색상 (Status) ─── */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error:   #EF4444;
+
+  /* ─── 브랜드 (Brand) ─── */
+  --color-brand-accent: #E60023;  /* 로고 원, 주요 CTA */
+  --color-chip-dark:    #211922;  /* 다크 칩 bg (nav 활성, 다크 CTA, 진행 바) */
+  --color-logo-fg:      #211922;  /* "Promptfolio" 워드마크 */
+
+  /* ─── 레거시 alias (기존 코드 호환) ─── */
+  --color-background:      #FFFFFF;
+  --color-ink:             #18181B;
+  --color-surface-base:    #000000;
+  --color-surface-muted:   #FFFFFF;
+  --color-surface-raised:  #FBFBF9;
+  --color-surface-strong:  #E5E5E0;
+  --color-text-primary:    #18181B;
+  --color-text-secondary:  #52525B;
+  --color-text-muted:      #71717A;
+  --color-text-inverse:    #FFFFFF;
+
+  /* ─── 타이포그래피 ─── */
+  /* Pencil 스펙: Inter (Google Fonts) — Pretendard에서 전환 */
+  --font-sans: 'Inter', system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, "SFMono-Regular", Menlo, Monaco,
+               Consolas, "Liberation Mono", "Courier New", monospace;
+
+  /* ─── 폰트 크기 ─── */
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 36px;
+
+  /* ─── 폰트 굵기 ─── */
+  --font-weight-normal:   400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+
+  /* ─── 반경 ─── */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-full: 9999px;
+
+  /* ─── 레거시 반경 alias ─── */
+  --radius-xs:     8px;
+  --radius-card:   16px;
+  --radius-button: 9999px;
+
+  /* ─── 간격 ─── */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* ─── 레거시 간격 alias ─── */
+  --spacing-token-1: 6px;
+  --spacing-token-2: 12px;
+  --spacing-token-3: 14px;
+
+  /* ─── 모션 ─── */
+  --duration-instant: 85ms;
+  --ease-standard:    cubic-bezier(0.2, 0, 0.2, 1);
+
+  /* ─── z-index ─── */
+  --z-dropdown: 1000;
+  --z-sticky:   1100;
+  --z-modal:    1200;
+  --z-toast:    1300;
+  --z-tooltip:  1400;
+
+  /* ─── 접근성: 포커스 링 ─── */
+  --focus-ring-color:  #E60023;
+  --focus-ring-width:  3px;
+  --focus-ring-offset: 2px;
+}
+
+/* ===================================================
+   다크 모드 — next-themes 클래스 기반
+   =================================================== */
+.dark {
+  --color-background:     #09090B;
+  --color-bg-primary:     #09090B;
+  --color-bg-secondary:   #111113;
+  --color-bg-tertiary:    #18181B;
+  --color-surface-muted:  #18181B;
+  --color-surface-raised: #27272A;
+  --color-surface-strong: #3F3F46;
+  --color-fg-primary:     #FAFAFA;
+  --color-fg-secondary:   #A1A1AA;
+  --color-fg-muted:       #71717A;
+  --color-text-primary:   #FAFAFA;
+  --color-text-secondary: #A1A1AA;
+  --color-text-muted:     #71717A;
+  --color-text-inverse:   #09090B;
+  --color-ink:            #FAFAFA;
+  --color-border:         #27272A;
+  --color-border-light:   #18181B;
+}
+
+.light {
+  --color-background:     #FFFFFF;
+  --color-bg-primary:     #FFFFFF;
+  --color-surface-muted:  #FFFFFF;
+  --color-surface-raised: #FBFBF9;
+  --color-surface-strong: #E5E5E0;
+  --color-fg-primary:     #18181B;
+  --color-fg-secondary:   #52525B;
+  --color-fg-muted:       #71717A;
+  --color-text-primary:   #18181B;
+  --color-text-secondary: #52525B;
+  --color-text-muted:     #71717A;
+  --color-text-inverse:   #FFFFFF;
+  --color-ink:            #18181B;
+}
+
+/* 시스템 다크 모드 지원 */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --color-background:     #09090B;
+    --color-bg-primary:     #09090B;
+    --color-bg-secondary:   #111113;
+    --color-bg-tertiary:    #18181B;
+    --color-surface-muted:  #18181B;
+    --color-surface-raised: #27272A;
+    --color-surface-strong: #3F3F46;
+    --color-fg-primary:     #FAFAFA;
+    --color-fg-secondary:   #A1A1AA;
+    --color-fg-muted:       #71717A;
+    --color-text-primary:   #FAFAFA;
+    --color-text-secondary: #A1A1AA;
+    --color-text-muted:     #71717A;
+    --color-text-inverse:   #09090B;
+    --color-ink:            #FAFAFA;
+    --color-border:         #27272A;
+    --color-border-light:   #18181B;
+  }
+}
+
+/* ===================================================
+   기본 스타일
+   =================================================== */
+body {
+  background-color: var(--color-background);
+  color: var(--color-fg-primary);
+  font-family: var(--font-sans);
+}
+
+/* ===================================================
+   접근성: 모션 감소 설정 전역 적용
+   =================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .masonry-item {
+    transition: none !important;
+  }
+
+  .toast {
+    animation: none !important;
+  }
+
+  .copy-icon {
+    transition: none !important;
+  }
+}
+
+/* ===================================================
+   접근성: 포커스 링 — 브랜드 레드 (#E60023)
+   =================================================== */
+*:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}

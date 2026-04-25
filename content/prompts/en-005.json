@@ -1,0 +1,16 @@
+{
+  "id": "isometric-app-ui-en",
+  "title": "Isometric App UI Illustration",
+  "description": "Clean isometric illustration of a mobile app interface for marketing and App Store visuals.",
+  "content": "Isometric 3D illustration of {argument name=\"app\" default=\"a fitness tracking app\"} interface, {argument name=\"color_scheme\" default=\"blue and white gradient\"}, clean design, floating UI elements, tech startup style.",
+  "language": "en",
+  "featured": false,
+  "author": { "name": "Promptfolio Team", "link": "https://promptfolio.app" },
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["app-web-design"],
+    "styles": ["isometric", "3d-render"],
+    "subjects": ["diagram-chart"]
+  },
+  "createdAt": "2026-04-19T15:00:00Z"
+}

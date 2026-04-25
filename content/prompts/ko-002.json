@@ -1,0 +1,16 @@
+{
+  "id": "anime-character-ko",
+  "title": "애니메이션 캐릭터 일러스트",
+  "description": "밝고 생동감 넘치는 애니메이션 스타일의 오리지널 캐릭터. SNS 프로필 또는 팬아트에 적합.",
+  "content": "Anime-style illustration of {argument name=\"character\" default=\"a brave young hero\"}, {argument name=\"outfit\" default=\"school uniform\"}, vibrant colors, clean line art, expressive eyes, white background.",
+  "language": "ko",
+  "featured": false,
+  "author": { "name": "Promptfolio Team" },
+  "sourceMedia": ["/images/codex-image-20260423-160752.png"],
+  "categories": {
+    "useCases": ["profile-avatar", "social-media-post"],
+    "styles": ["anime-manga", "illustration"],
+    "subjects": ["character"]
+  },
+  "createdAt": "2026-04-13T14:00:00Z"
+}
